@@ -55,6 +55,9 @@ def generate(source: path.Path, target: path.Path):
             if get_default(prop, "IsSerialized"): flags.append("Serialized")
             if get_default(prop, "IsInternal"): flags.append("Internal")
             if get_default(prop, "ReadOnly"): flags.append("ReadOnly")
+            if get_default(prop, "Getter"): flags.append("Has Getter")
+            if get_default(prop, "Setter"): flags.append("Has Setter")
+            if get_default(prop, "Experimental"): flags.append("Experimental")
 
             return f"``{"`` ``".join(flags)}``"
         

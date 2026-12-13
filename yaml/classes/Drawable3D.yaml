@@ -1,0 +1,72 @@
+Name: Drawable3D
+Description: Any object that is displayed to the screen in some way, shape or form
+Category: 3D
+BaseType: Transformable3D
+IsAbstract: true
+Properties:
+  - Name: Drawable
+    Type: DreamMesh
+    IsInternal: true
+    Description: The internal 3DreamEngine object for this Drawable.
+  - Name: BoundingSphere
+    Type: DreamBoundingSphere
+    IsInternal: true
+    Description: The bounding sphere, an object used for performance reasons to know if an object should be rendered or is in range of a raycast.
+  - Name: World
+    Type: Environment
+    Description: The Environment object this Drawable is rendering and simulating physics in.
+  - Name: Collidable
+    Type: bool
+    Setter: true
+    IsSerialized: true
+    Description: If this object can interact with other objects in the physics world
+  - Name: Dynamic
+    Type: bool
+    Setter: true
+    IsSerialized: true
+    Description: If this object can have physics forces applied on it.
+  - Name: PhysicalShape
+    Type: Enum.PhysicalShape
+    Description: The Physical shape of this object, can currently either be "Capsule", "Cube" or "Sphere"
+  - Name: Mass
+    Type: number
+  - Name: Velocity
+    Setter: true
+    Getter: true
+    IsSerialized: true
+    Type: Vector3
+  - Name: RotationalVelocity
+    Setter: true
+    Getter: true
+    IsSerialized: true
+    Type: Vector3
+    Description: The Rotational, or Angular velocity when this object has physics
+  - Name: MaterialOverrides
+    Type: table
+    Description: A table of overrides for this object's material, its not reccommended to set this directly.
+  - Name: Material
+    Setter: true
+    Type: Material
+    Description: The material this object has been assigned, by default it is assigned to a built-in default material.
+Methods:
+  - Name: GetPhysicsTransform
+    Description: Get the physical transform of this object.
+  - Name: SetMaterialOverride
+    Description: Set a material override for this object.
+    Parameters:
+      - Name: Name
+        Type: string
+      - Name: Value
+        Type: any
+  - Name: RemoveMaterialOverride
+    Description: Remove a material override for this object.
+    Parameters:
+      - Name: Name
+        Type: string
+  - Name: CheckAABB
+    Description: Check if a rect is intersecting with the rect of this Drawable.
+    Parameters:
+      - Name: Min
+        Type: Vector3
+      - Name: Max
+        Type: Vector3

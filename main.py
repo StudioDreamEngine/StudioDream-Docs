@@ -2,7 +2,7 @@ import os
 
 def getClassLink(className):
     # Find the actual link for the input classname by searching for the markdown file
-    search_path = "docs/api/"
+    search_path = "docs/"
     
     search_name = className
     if className.endswith("Enum"):
@@ -17,7 +17,7 @@ def getClassLink(className):
                     filePath = filePath[len(search_path):]
                     filePath = filePath[:-3]
                     
-                    return "[%s](/api/%s/)" % (className, filePath)
+                    return "[%s](/%s/)" % (className, filePath)
     
     return "?"
 

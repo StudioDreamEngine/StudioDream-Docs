@@ -117,9 +117,6 @@ Methods:
   - Name: RemoveParent
     IsInternal: true
     Description: Remove thing parent
-  - Name: SetParent
-    IsInternal: true
-    Description: Set thing parent
   - Name: DescendantOf
     IsInternal: false
     Description: Checks if given thing a a descendant of thing
@@ -143,10 +140,7 @@ Methods:
     Description: Gets thing descendants
   - Name: GetDescendantTree
     IsInternal: false
-    Description: Gets thing tree descendants
-  - Name: GetDescendantTree
-    IsInternal: false
-    Description: Gets thing descendants in a table
+    Description: Gets thing descendants as a table
   - Name: AncestorOf
     IsInternal: false
     Description: Checks if given descendant is a ancestor of thing
@@ -163,4 +157,12 @@ Methods:
     IsInternal: false
     Description: Clears all children of thing, has a filter that ignores the children that has the matching name on the given filter
     Example: Object:ClearAllChildren({"ChildNameHere","EpicObject","Luz"})
-
+  - Name: Update
+    IsInternal: true
+    Description: Called during object update
+  - Name: PostUpdate
+    IsInternal: true
+    Description: Called during object update
+  - Name: Invalidate
+    IsInternal: true
+    Description: Called during object update

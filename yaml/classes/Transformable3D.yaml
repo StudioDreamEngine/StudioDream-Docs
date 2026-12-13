@@ -1,6 +1,29 @@
 Name: Transformable3D
-Description: This is the base class for all things
+Description: Any object that has a position and rotation in 3D space
 Category: 3D
 BaseType: Thing
 IsAbstract: true
 Properties:
+  - Name: Position
+    Setter: true
+    Type: Vector3
+    Description: Position of this object in 3D space
+  - Name: Transform
+    Setter: true
+    IsSerialized: true
+    Type: Transform3D
+    Description: The Transformation of this object in 3D space
+  - Name: LocalTransform
+    Experimental: true
+    IsSerialized: true
+    Type: Transform3D
+    Setter: true
+    Description: Transformation applied AFTER the objects main transformation, meant to give more control. THIS CAN BREAK STUDIO TOOLS! USE WITH CAUTION!
+  - Name: Matrix
+    IsInternal: true
+    Description: The internal matrix of this object.
+  # Scale property is to be documented in Drawable3D.
+Methods:
+  - Name: GetWorld
+    ReturnType: Environment
+    Description: Get the world object this Transformable3D is being rendered to, it is not reccommended to use this function.

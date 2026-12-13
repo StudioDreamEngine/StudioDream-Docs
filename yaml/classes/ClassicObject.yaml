@@ -1,0 +1,5 @@
+Name: ClassicObject
+Description: Base class for all classic objects (https://github.com/rxi/classic)
+Category: Internal
+BaseType: Object
+IsAbstract: true

@@ -1,0 +1,9 @@
+Name: Object
+Description: Base class for all objects
+Category: Internal
+IsAbstract: true
+Properties:
+  - Name: Type
+    ReadOnly: true
+    Type: string
+    Description: This object's type

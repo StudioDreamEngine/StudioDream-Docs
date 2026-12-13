@@ -1,0 +1,11 @@
+Name: Mesh
+Description: A 3d object with a mesh assigned to it.
+Category: 3D
+BaseType: Drawable3D
+IsCreatable: true
+Properties:
+  - Name: Resource
+    IsSerialized: true
+    Setter: true
+    Type: Identifier
+    Description: The mesh resource this object uses for physics and rendering
