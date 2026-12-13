@@ -1,0 +1,73 @@
+Name: Thing
+Description: This is the base class for all things
+Category: Internal
+BaseType: ClassicObject
+IsAbstract: true
+Properties:
+  - Name: Serializable
+    IsInternal: true
+    Type: boolean
+    Description: If this thing will be saved to a file
+  - Name: TruelySerializable
+    IsInternal: true
+    Type: boolean
+    Description: If this thing will be saved to a file by its parents
+  - Name: ClassName
+    IsInternal: false
+    Type: string
+    Description: Class name of the thing
+  - Name: ParentChanged
+    IsInternal: false
+    Type: Signal
+    Description: If thing parent changed
+  - Name: ChildrenChanged
+    IsInternal: false
+    Type: Signal
+    Description: If a thing children changed
+  - Name: ChildrenChanged
+    IsInternal: false
+    Type: Signal
+    Description: If a thing children changed
+  - Name: PropertyChanged
+    IsInternal: false
+    Type: Signal
+    Description: If any property of the thing changed
+  - Name: AttributeChanged
+    IsInternal: false
+    Type: Signal
+    Description: If an attribute of the thing changed
+  - Name: OnDestroy
+    IsInternal: false
+    Type: Signal
+    Description: When thing is destroyed
+  - Name: Children
+    IsInternal: true
+    Type: table
+    Description: All thing children
+  - Name: Parent
+    IsInternal: false
+    Type: Thing
+    Description: Thing current parent
+  - Name: Scene
+    IsInternal: false
+    Type: Thing
+    Description: Thing parented Scene
+  - Name: UUID
+    IsInternal: false
+    Type: Thing
+    Description: UUID of thing
+  - Name: Attributes
+    IsInternal: true
+    Type: table
+    Description: All thing attributes
+Methods:
+  - Name: OnReady
+    IsInternal: true
+    Description: Fired once the most basic parts of an object are initally configured (UUID, ClassName, API, Properties)
+  - Name: DefineAPI
+    IsInternal: true
+    Description: Fired only during API dump and after inital creation
+  - Name: AddPlaceholderSignal
+    IsInternal: false
+    Description: Inserts a signal on thing that gets automaticly disconnected when thing is destroyed
+    

@@ -17,12 +17,12 @@
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_72_80" result="shape"/>
 </filter>
 <linearGradient id="paint0_linear_72_80" x1="17" y1="5" x2="17" y2="27" gradientUnits="userSpaceOnUse">
-<stop stop-color="#FFB33A"/>
-<stop offset="1" stop-color="#FF7B42"/>
+<stop stop-color="#D3DAFF"/>
+<stop offset="1" stop-color="#A6A7FF"/>
 </linearGradient>
 <linearGradient id="paint1_linear_72_80" x1="15" y1="7" x2="15" y2="27" gradientUnits="userSpaceOnUse">
-<stop stop-color="#FFE867"/>
-<stop offset="1" stop-color="#FFBD43"/>
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#BECDFF"/>
 </linearGradient>
 <clipPath id="clip0_72_80">
 <rect width="32" height="32" fill="white"/>
