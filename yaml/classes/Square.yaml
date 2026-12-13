@@ -1,0 +1,31 @@
+Name: Square
+Description: Basic square thing
+Category: UI
+BaseType: BaseGui
+IsAbstract: false
+Properties:
+
+  - Name: Corners
+    IsInternal: false
+    Type: CornerRadius
+    Description: All four corners configuration of square
+
+  - Name: Gradient
+    IsInternal: false
+    Type: GradientSequence
+    Description: Gradient sequence of square
+
+  - Name: OutlineSize
+    IsInternal: false
+    Type: number
+    Description: Size of square outline
+
+  - Name: OutlineColor
+    IsInternal: false
+    Type: number
+    Description: Color of square outline
+
+  - Name: OutlineTransparency
+    IsInternal: false
+    Type: number
+    Description: Transparency of square outline

@@ -1,0 +1,52 @@
+Name: SlideBar
+Description: An square that is draggable on X and Y side
+Category: UI
+BaseType: Square
+IsAbstract: false
+Properties:
+
+  - Name: StartHolding
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when user starts holding slide bar
+
+  - Name: EndHolding
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when user stops holding slide bar
+
+  - Name: ChangedPercentage
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when Percentage changes
+
+  - Name: Hovering
+    IsInternal: false
+    Type: boolean
+    ReadOnly: true
+    Description: If mouse is hovering thing, it will turn true
+
+  - Name: Collidable
+    IsInternal: false
+    Type: boolean
+    Description: If false, SlideBar can pass thought parent UI corners
+
+  - Name: Percentage
+    IsInternal: false
+    Type: number
+    Description: Current Percentage of the bar
+
+  - Name: SlideAxis
+    IsInternal: false
+    Type: Enum
+    Description: Determinates if the the thing will slide up or side ways
+
+  - Name: CanMove
+    IsInternal: false
+    Type: boolean
+    Description: If false, thing cannot be dragged
+
+  - Name: AdjustYAxis
+    IsInternal: false
+    Type: boolean
+    Description: If true, can fix thing on smaller viewports

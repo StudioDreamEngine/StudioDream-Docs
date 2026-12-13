@@ -1,0 +1,48 @@
+Name: Viewport
+Description: Viewport
+Category: UI
+BaseType: Square
+IsAbstract: true
+Properties:
+
+  - Name: RenderContainer
+    IsInternal: false
+    Type: Thing
+    Description: If configured, Uses thing as a RenderContainer (Only environment and ViewportContainer applies to this)
+
+  - Name: UseMSAA
+    IsInternal: false
+    Type: boolean
+    Description: If true, uses Multisample Anti-Aliasing
+
+  - Name: UseBuffer
+    IsInternal: false
+    Type: boolean
+    Description: If true, uses Buffer
+
+  - Name: FilterType
+    IsInternal: false
+    Type: Enum
+    Description: Viewport renderer filter type
+
+  - Name: Backing
+    IsInternal: false
+    Type: Thing
+    Description: uses a seperate viewport for backing, this viewport will simply just be rendered again below everything else
+
+Methods:
+- Name: IsViewport
+  ReturnType: boolean
+  Description: Returns if its a Viewport
+
+- Name: GetCanvas
+  ReturnType: table
+  Description: Returns first Canvas buffer if the first argument is true, else it returns the Viewport Canvas, Returns second the StencilCanvas as DepthStencil.
+
+- Name: GetAbsolutePosition
+  ReturnType: Vector2
+  Description: Returns viewport position
+
+- Name: GetTarget()
+  ReturnType: Thing
+  Description: Returns RenderContainer or the thing itself

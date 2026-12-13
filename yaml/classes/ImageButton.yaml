@@ -1,0 +1,37 @@
+Name: ImageButton
+Description: Image2D thing but clickable
+Category: UI
+BaseType: Image2D
+IsAbstract: false
+Properties:
+
+  - Name: Clicked
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when user clicks on thing
+
+  - Name: RightClicked
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when user right clicks on thing
+
+  - Name: Released
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when user releases clicking
+
+  - Name: Released
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when user releases clicking
+
+  - Name: HoverCursor
+    IsInternal: false
+    Type: boolean
+    Description: If true, the cursor changes to a Hover state when hovering thing
+
+  - Name: BeingClicked
+    IsInternal: false
+    ReadOnly: true
+    Type: boolean
+    Description: Turns true or false if the user releases or clicks the thing

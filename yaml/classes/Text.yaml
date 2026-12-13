@@ -1,0 +1,37 @@
+Name: Text
+Description: Basic text thing
+Category: UI
+BaseType: Square
+IsAbstract: false
+Properties:
+
+  - Name: TextSize
+    IsInternal: false
+    Type: number
+    Description: Font size of text, gets cancelled if TextScaled is true
+
+  - Name: TextScaled
+    IsInternal: false
+    Type: boolean
+    Description: Automaticly sizes the font depending on the thing size
+
+  - Name: Text
+    IsInternal: false
+    Type: string
+    Description: Thing text
+
+  - Name: Font
+    IsInternal: false
+    Type: Resource
+    Description: Thing current font, Uses studio default if doesnt have one set
+
+  - Name: Alignment
+    IsInternal: false
+    Type: Enum
+    Description: Text alignment, can also be customized if u give it a Vector2
+    Example: Object.Alignment = Enum.Alignment.Center\n --Or\n Object.Alignment = Vector2.new(0.5,0.5)
+
+  - Name: FilterType
+    IsInternal: false
+    Type: Enum
+    Description: Font filter type

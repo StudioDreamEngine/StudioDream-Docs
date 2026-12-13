@@ -1,0 +1,182 @@
+Name: BaseGui
+Description: This is the base class for all UI things
+Category: UI
+BaseType: Thing
+IsAbstract: true
+Properties:
+  - Name: Size
+    IsInternal: false
+    Type: Pivot2D
+    Description: Size of thing
+  
+  - Name: Position
+    IsInternal: false
+    Type: Pivot2D
+    Description: Position of thing
+  
+  - Name: Pivot
+    IsInternal: false
+    Type: Vector2
+    Description: Pivot or Anchor of thing
+  
+  - Name: Rotation
+    IsInternal: false
+    Type: number
+    Description: Rotation of thing
+  
+  - Name: Layer
+    IsInternal: false
+    Type: number
+    Description: Layer of thing
+  
+  - Name: PropagatedChange
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when visbility or size are changed
+  
+  - Name: PostTransform
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when transforms are updated
+  
+  - Name: AutomaticSize
+    IsInternal: false
+    Type: Enum
+    Description: When index, sizes thing based on the position and size of the children
+  
+  - Name: SquareAxis
+    IsInternal: false
+    Type: Enum
+    Description: When index, sizes thing based on a square
+  
+  - Name: BlendMode
+    IsInternal: false
+    Type: Enum
+    Description: Thing blending mode
+  
+  - Name: Active
+    IsInternal: false
+    Type: boolean
+    Description: Activates thing (Made for buttons or text input)
+  
+  - Name: AbsoluteLayer
+    IsInternal: false
+    Type: number
+    Description: The absolute layer of thing on screen
+  
+  - Name: ListOrder
+    IsInternal: false
+    Type: number
+    Description: Thing list order (Used for ListLayout)
+  
+  - Name: MouseLocked
+    IsInternal: false
+    Type: boolean
+    Description: Locks mouse when dragging UI
+  
+  - Name: LockOrigin
+    IsInternal: false
+    Type: Vector2
+    Description: Locks mouse based on the Origin
+  
+  - Name: DontDraw
+    IsInternal: false
+    Type: boolean
+    Description: If true, doesnt draw thing
+  
+  - Name: ColorMultiplier
+    IsInternal: false
+    Type: number
+    Description: Multiplies thing background color
+  
+  - Name: DisplayUI
+    IsInternal: false
+    Type: Thing
+  
+  - Name: BackgroundColor
+    IsInternal: false
+    Type: Color
+    Description: Thing background color
+  
+  - Name: BackgroundTransparency
+    IsInternal: false
+    Type: number
+    Description: Thing background transparency
+  
+  - Name: ForegroundColor
+    IsInternal: false
+    Type: Color
+    Description: Thing foreground color, his utility can change depending on the extended class
+  
+  - Name: ForegroundTransparency
+    IsInternal: false
+    Type: number
+    Description: Thing foreground transparency
+
+  - Name: Transparency
+    IsInternal: false
+    Type: number
+    Description: Thing transparency
+
+  - Name: ViewportPosition
+    IsInternal: false
+    ReadOnly: true
+    Type: Vector2
+    Description: Thing position based on the viewport
+
+  - Name: AbsolutePosition
+    IsInternal: false
+    ReadOnly: true
+    Type: Vector2
+    Description: Thing absolute position
+
+  - Name: AbsoluteRotation
+    IsInternal: false
+    ReadOnly: true
+    Type: number
+    Description: Thing absolute rotation
+
+  - Name: AbsolutePivot
+    IsInternal: false
+    ReadOnly: true
+    Type: Vector2
+    Description: Thing absolute pivot
+  
+  - Name: AbsoluteSize
+    IsInternal: false
+    ReadOnly: true
+    Type: Vector2
+    Description: Thing absolute size
+  
+  - Name: RotationPivot
+    IsInternal: false
+    Type: Vector2
+    Description: Thing rotation pivot
+
+  - Name: CenterRotation
+    IsInternal: false
+    Type: boolean
+    Description: If true, rotation ignores RotationPivot and rotates by the center
+
+  - Name: Visible
+    IsInternal: false
+    Type: boolean
+    Description: If false, doesnt display thing and their children
+
+  - Name: TruelyVisible
+    IsInternal: false
+    ReadOnly: true
+    Type: boolean
+    Description: Thing truely visiblity
+
+Methods:
+  - Name: IsVisible
+    IsInternal: false
+    Description: Returns if thing is truely visible
+
+  - Name: IsActive
+    IsInternal: false
+    Description: Returns if thing is truely active
+
+
+  

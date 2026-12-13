@@ -1,0 +1,46 @@
+Name: TextInput
+Description: Text thing but writable
+Category: UI
+BaseType: Text
+IsAbstract: false
+Properties:
+
+  - Name: Hovering
+    IsInternal: false
+    Type: boolean
+    Description: If mouse is hovering text input, it will turn true
+
+  - Name: Placeholder
+    IsInternal: false
+    Type: string
+    Description: This text displays when text has nothing
+
+  - Name: PlaceholderActive
+    IsInternal: false
+    Type: boolean
+    Description: If false, Placeholder doesnt get displayed
+
+  - Name: ClearWhenFocus
+    IsInternal: false
+    Type: boolean
+    Description: If true, clears text when focused
+  
+  - Name: SinkHovering
+    IsInternal: false
+    Type: boolean
+    Description: If true, children that is also under this object can also be hovered
+
+  - Name: FocusEnd
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when focus ends
+
+  - Name: FocusStart
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when focus start
+
+  - Name: Typed
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when the user writes something

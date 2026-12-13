@@ -1,0 +1,52 @@
+Name: TextButton
+Description: Text thing but clickable
+Category: UI
+BaseType: Text
+IsAbstract: false
+Properties:
+
+  - Name: HoverColorMultiplier
+    IsInternal: false
+    Type: number
+    Description: When hovered, Changes ColorMultiplier to this value
+
+  - Name: ClickingColorMultiplier
+    IsInternal: false
+    Type: number
+    Description: When clicking, Changes ColorMultiplier to this value
+
+  - Name: Transition
+    IsInternal: false
+    Type: boolean
+    Description: If true, ColorMultiplier transitions to Clicking or Hover ColorMultipliers
+
+  - Name: Clicked
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when user clicks on thing
+
+  - Name: RightClicked
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when user right clicks on thing
+
+  - Name: Released
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when user releases clicking
+
+  - Name: Released
+    IsInternal: false
+    Type: Signal
+    Description: Invoked when user releases clicking
+
+  - Name: HoverCursor
+    IsInternal: false
+    Type: boolean
+    Description: If true, the cursor changes to a Hover state when hovering thing
+
+  - Name: BeingClicked
+    IsInternal: false
+    ReadOnly: true
+    Type: boolean
+    Description: Turns true or false if the user releases or clicks the thing

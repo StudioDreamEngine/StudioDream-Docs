@@ -1,0 +1,40 @@
+Name: Image2D
+Description: Basic text thing
+Category: UI
+BaseType: Square
+IsAbstract: false
+Properties:
+
+  - Name: Resource
+    IsInternal: false
+    Type: Resource
+    Description: Image resource used to render
+
+  - Name: ImageRect
+    IsInternal: false
+    Type: Rect
+    Description: Image rect configuration
+
+  - Name: ScaleType
+    IsInternal: false
+    Type: Enum
+    Description: Image scale type
+
+  - Name: FilterType
+    IsInternal: false
+    Type: Enum
+    Description: Image rendering filter type
+
+  - Name: Flipped
+    IsInternal: false
+    Type: boolean
+    Description: If true, the image gets flipped
+
+  - Name: NineSlice
+    IsInternal: false
+    Type: boolean
+    Description: Image nine slice configuration
+
+Methods:
+
+  

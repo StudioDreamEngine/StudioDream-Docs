@@ -1,0 +1,35 @@
+Name: Viewport3D
+Description: Viewport used to render 3D things, Renders everything under it or under the RenderContainer
+Category: UI
+BaseType: Viewport
+IsAbstract: false
+Properties:
+
+  - Name: Hovering
+    IsInternal: false
+    ReadOnly: true
+    Type: boolean
+    Description: If mouse is hovering on the viewport, turns true 
+
+  - Name: SinkHovering
+    IsInternal: false
+    Type: boolean
+    Description: If true, children that is also under this object can also be hovered
+
+  - Name: Canvases
+    IsInternal: false
+    Type: table
+    Description: 3DreamEngine Canvas
+
+  - Name: AdornRay
+    IsInternal: false
+    Type: CastResult
+    Description: 3DreamEngine Canvas
+
+Methods:
+
+  - Name: GetCamera
+    ReturnType: Thing
+    Description: Returns camera
+
+
