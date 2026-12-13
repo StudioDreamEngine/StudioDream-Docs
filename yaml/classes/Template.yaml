@@ -1,0 +1,13 @@
+Name: Thing
+Description: This is the base class for all things
+Category: Internal
+BaseType: ClassicObject
+IsAbstract: true
+Properties:
+  - Name: Serializable
+    IsInternal: true
+    Type: boolean
+    Description: If this object will be saved to a file
+Methods:
+  - Name: BindConstraint
+    IsInternal: true

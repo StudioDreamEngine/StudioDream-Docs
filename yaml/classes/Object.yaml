@@ -1,9 +1,0 @@
-Name: Object
-Description: Base class for every kind of object
-Category: Internal
-IsAbstract: true
-Properties:
-- Name: Type
-  IsAccessible: true
-  IsSerialized: false
-  Type: string
