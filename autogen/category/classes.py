@@ -105,7 +105,12 @@ def generate(source: path.Path, target: path.Path):
             append_line(add_flags(prop))
             append_line("")
             append_line(get_default(prop, "Description", f"The {prop["Name"]} of this object."))
-            append_line("")
+
+            if ("Example" in prop.keys()):
+                append_line("### Example")
+                append_line("```lua\n"+prop["Example"]+"\n```")
+            else:
+                append_line("")
 
         methods = ("Methods" in file_yaml) and file_yaml["Methods"] or []
 

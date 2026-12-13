@@ -1,0 +1,6 @@
+Name: Transformable3D
+Description: This is the base class for all things
+Category: 3D
+BaseType: Thing
+IsAbstract: true
+Properties:
