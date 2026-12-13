@@ -7,7 +7,7 @@ import category.classes as classes
 
 
 source_path = path.Path(".") / "yaml"
-target_path = path.Path(".") / "docs" / "api"
+target_path = path.Path(".") / "docs"
 
 
 
