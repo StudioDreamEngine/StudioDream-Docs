@@ -58,6 +58,7 @@ def generate(source: path.Path, target: path.Path):
             if get_default(prop, "Getter"): flags.append("Has Getter")
             if get_default(prop, "Setter"): flags.append("Has Setter")
             if get_default(prop, "Experimental"): flags.append("Experimental")
+            if get_default(prop, "Dot"): flags.append("This method uses . instead of :")
 
             return f"``{"`` ``".join(flags)}``"
         
