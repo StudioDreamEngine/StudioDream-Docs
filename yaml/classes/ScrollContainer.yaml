@@ -1,0 +1,73 @@
+Name: ScrollContainer
+Description: ScrollContainer is a Viewport that can scroll
+Category: UI
+BaseType: ViewportLite
+IsAbstract: false
+Properties:
+
+  - Name: ScrollTarget
+    IsInternal: false
+    Type: number
+    Description: Current Y axis target
+
+  - Name: ScrollPosition
+    IsInternal: false
+    Type: number
+    Description: Current Y axis position
+
+  - Name: CanvasSize
+    IsInternal: false
+    Type: Pivot2D
+    Description: Inner canvas size
+
+  - Name: UseCanvasSize
+    IsInternal: false
+    Type: boolean
+    Description: If or if not to use the canvas size for the scale attribute of pivots
+
+  - Name: BarColor
+    IsInternal: false
+    Type: Color
+    Description: Default bar color
+
+  - Name: BarTransparency
+    IsInternal: false
+    Type: Color
+    Description: Default bar transparency
+
+  - Name: BarTransparency
+    IsInternal: false
+    Type: number
+    Description: Default bar transparency
+
+  - Name: BarWidth
+    IsInternal: false
+    Type: number
+    Description: Default bar width
+
+  - Name: PresentOnVisible
+    IsInternal: false
+    Type: boolean
+    Description: Makes children that is present, get visible
+
+  - Name: LinkedSlidebar
+    IsInternal: false
+    Type: Thing
+    Description: If a slider bar is linked, default bar gets disabled
+
+Methods:
+  - Name: SetScroll
+    #ReturnType: boolean
+    Description: Sets ScrollTarget
+
+  - Name: GetCanvasSize
+    ReturnType: Vector2
+    Description: Returns canvas absolute size
+
+  - Name: GetScrollRect
+    ReturnType: Rect
+    Description: Gets scroll rect
+
+  - Name: Present
+    #ReturnType: Rect
+    Description: Resets Scroll position and target
