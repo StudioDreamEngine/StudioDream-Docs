@@ -1,0 +1,19 @@
+Name: InputMouseObject
+Description: Given object type when MouseMoved signal is invoked
+Category: Data
+IsCreatable: false
+Properties:
+  - Name: Position
+    IsInternal: false
+    Type: Vector2
+    ReadOnly: true
+    Description: The position of the mouse on screen
+
+  - Name: Delta
+    IsInternal: false
+    Type: Vector2
+    ReadOnly: true
+    Description: Delta position of the mouse
+
+
+  

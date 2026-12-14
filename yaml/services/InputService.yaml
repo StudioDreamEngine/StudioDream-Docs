@@ -1,0 +1,62 @@
+Name: InputService
+Description: Service used to keep track of input
+Category: Input
+IsCreatable: false
+Properties:
+  - Name: KeyEvent
+    IsInternal: false
+    Type: Signal
+    Description: Gives a key, and if its being pressed or not
+    ReturnType: Enum, boolean
+
+  - Name: MouseEvent
+    IsInternal: false
+    Type: Signal
+    Description: Returns if mouse is being clicked or not
+    ReturnType: boolean
+
+  - Name: MouseMoved
+    IsInternal: false
+    Type: Signal
+    Description: Returns InputMouseObject when mouse is moved
+    ReturnType: InputMouseObject
+
+  - Name: JoystickAdded
+    IsInternal: false
+    Type: Signal
+    Description: Returns Joystick object when a Controller is connected to the device
+    ReturnType: Joystick
+
+  - Name: JoystickRemoved
+    IsInternal: false
+    Type: Signal
+    Description: Returns Joystick id when a Controller is disconnected from the device
+    ReturnType: number
+
+Methods:
+  #- Name: GetJoystickByPrimitive
+  #  Description: Gets Joystick by love2d primitive Joystick object
+  #  ReturnType: Joystick
+  #  Parameters:
+  #  - Name: Primitive
+  #    Type: love2dJoystick
+
+  - Name: GetJoystickByID
+    Description: Gets joystick by their ID
+    ReturnType: Joystick
+    Parameters:
+    - Name: ID
+      Type: number
+
+  - Name: GetJoysticks
+    Description: Gets all joysticks connected to the device
+    ReturnType: table
+
+  - Name: KeyDown
+    Description: See if given key is currently being pressed
+    ReturnType: boolean
+
+  - Name: KeyDownNumber
+    Description: See if given key is currently being pressed
+    ReturnType: number
+  

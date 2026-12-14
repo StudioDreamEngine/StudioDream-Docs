@@ -1,0 +1,40 @@
+Name: DataObject
+Description: Given object type when creates or gets a data in DataService
+Category: Data
+IsCreatable: false
+Properties:
+  - Name: Path
+    IsInternal: false
+    Type: string
+    ReadOnly: true
+    Description: The path of the data file
+
+  - Name: AbsolutePath
+    IsInternal: false
+    Type: string
+    ReadOnly: true
+    Description: The absolute path of the data file, goes all the way down to the user folder.
+
+  - Name: Name
+    IsInternal: false
+    Type: string
+    ReadOnly: true
+    Description: The name of the data file
+    
+Methods:
+  - Name: WriteData
+    Description: Writes the data on the data file, recommend using SerializationService if you are doing more complex saving
+    Parameters:
+    - Name: Data
+      Type: string
+  
+  - Name: GetData
+    Description: Gets current written data on the data file
+    ReturnType: string
+
+  - Name: GetSize
+    Description: Gets current size by bytes on data file
+    ReturnType: number
+
+
+  

@@ -1,0 +1,25 @@
+Name: SerializationService
+Description: Service used to transform given value to string, works best together with DataService
+Category: Data
+IsCreatable: false
+Properties:
+
+Methods:
+  - Name: Serialize
+    Description: Serializes given data
+    ReturnType: string
+    Parameters:
+    - Name: SerializeType
+      Type: string
+    - Name: Data
+      Type: any
+
+  - Name: Deserialize
+    Description: Deserializes given data
+    ReturnType: any
+    Parameters:
+    - Name: SerializeType
+      Type: string
+    - Name: Data
+      Type: string
+  

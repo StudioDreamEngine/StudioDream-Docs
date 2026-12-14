@@ -1,0 +1,68 @@
+Name: Joystick
+Description: Given object type when gets by InputService
+Category: Input
+IsCreatable: false
+Properties:
+  - Name: Name
+    IsInternal: false
+    Type: string
+    ReadOnly: true
+    Description: Name of the joystick
+
+  - Name: ID
+    IsInternal: false
+    Type: number
+    ReadOnly: true
+    Description: ID of the joystick
+
+  - Name: ButtonPressed
+    IsInternal: false
+    Type: Signal
+    ReadOnly: true
+    ReturnType: Enum
+    Description: Returns a key when button of the joystick is pressed
+
+  - Name: ButtonReleased
+    IsInternal: false
+    Type: Signal
+    ReadOnly: true
+    ReturnType: Enum
+    Description: Returns a key when button of the joystick is released
+    
+Methods:
+  - Name: IsGamepad
+    Description: Checks if Joystick is a gamepad
+    ReturnType: boolean
+
+  - Name: IsGamepad
+    Description: Checks if Joystick button is being pressed
+    ReturnType: boolean
+    Parameters:
+    - Name: Button
+      Type: Enum
+
+  - Name: GetGamepadAxis
+    Description: Gets left or right Joystick axis
+    ReturnType: Vector2
+    Parameters:
+    - Name: LeftOrRight
+      Type: Enum
+
+  - Name: IsVibrationSuported
+    Description: Check if Joystick suports vibration
+    ReturnType: boolean
+
+  - Name: GetVibration
+    Description: Get current vibration of the controller, first segment of table is left vibration, second is right
+    ReturnType: table
+
+  - Name: SetVibration
+    Description: Sets left and right Joystick vibration
+    Parameters:
+    - Name: Left
+      Type: number
+    - Name: Right
+      Type: number
+
+
+  

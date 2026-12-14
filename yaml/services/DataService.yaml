@@ -1,0 +1,39 @@
+Name: DataService
+Description: Service used to write files in the user data folder
+Category: Data
+IsCreatable: false
+Properties:
+  - Name: SaveOn
+    IsInternal: false
+    Type: string
+    ReadOnly: true
+    Description: This property is the name of the current save folder of the project
+
+  - Name: CurrentSavePath
+    IsInternal: false
+    Type: string
+    ReadOnly: true
+    Description: This property is the path to the current save folder path of the project in the user data folder
+
+Methods:
+  - Name: GetData
+    Description: Gets data object by name
+    ReturnType: DataObject
+    Parameters:
+    - Name: Name
+      Type: string
+
+  - Name: DoesProjectDataExist
+    Description: Checks if a project folder name is using the same name from given path
+    ReturnType: boolean
+    Parameters:
+    - Name: Path
+      Type: string
+
+  - Name: CreateData
+    Description: Creates a data file on the project data folder with the given name
+    ReturnType: DataObject
+    Parameters:
+    - Name: Name
+      Type: string
+  

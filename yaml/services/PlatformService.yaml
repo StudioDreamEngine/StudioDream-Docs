@@ -1,0 +1,59 @@
+Name: PlatformService
+Description: Service used to modify or get window info
+Category: Platform
+IsCreatable: false
+Methods:
+  - Name: SetSize
+    Description: Sets window size
+    Parameters:
+    - Name: Size
+      Type: Vector2
+
+  - Name: GetPosition
+    Description: Gets window position
+    ReturnType: Vector2
+
+  - Name: SetPosition
+    Description: Sets window position
+    Parameters:
+    - Name: Position
+      Type: Vector2
+
+  - Name: SetFlag
+    Description: Sets window flag, we recommend to look at love2d window setmode when doing this
+    Parameters:
+    - Name: Flag
+      Type: string
+    - Name: Value
+      Type: any
+
+  - Name: GetFullscreen
+    Description: Check if window is fullscreen
+    ReturnType: Tuple - (boolean, love2dFullscreenType)
+
+  - Name: ChangeTitle
+    Description: Changes window title
+    Parameters:
+    - Name: NewTitle
+      Type: string
+
+  - Name: ChangeIcon
+    Description: Changes window icon
+    Parameters:
+    - Name: Resource
+      Type: Resource
+
+  - Name: OpenURL
+    Description: Opens an URL
+    Parameters:
+    - Name: URL
+      Type: string
+
+  - Name: GetExecutablePath
+    Description: Returns executable path
+    ReturnType: string
+
+  - Name: IsFused
+    Description: Checks if the project is built
+    ReturnType: boolean
+  

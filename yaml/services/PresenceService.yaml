@@ -1,0 +1,19 @@
+Name: PresenceService
+Description: Service used for discord presence system
+Category: Platform
+IsCreatable: false
+Properties:
+   - Name: State
+     Description: Current presence state
+     Type: string
+
+   - Name: Details
+     Description: Current presence details
+     Type: string
+Methods:
+  - Name: InitDiscord
+    Description: Start discord presence
+    Parameters:
+    - Name: applicationId
+      Type: number
+  

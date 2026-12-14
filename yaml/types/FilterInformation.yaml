@@ -1,0 +1,19 @@
+Name: FilterInformation
+Description: Given object type when filters an information in SpatialService
+Category: Data
+IsCreatable: false
+Properties:
+  - Name: Whitelist
+    IsInternal: false
+    Type: boolean
+    ReadOnly: true
+    Description: If it is a Whitelist filter type
+
+  - Name: List
+    IsInternal: false
+    Type: table
+    ReadOnly: true
+    Description: Table of objects
+
+
+  

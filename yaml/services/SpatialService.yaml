@@ -1,0 +1,38 @@
+Name: SpatialService
+Description: Service used for 3D stuff, like raycast shooting, Area detection, etc
+Category: 3D
+IsCreatable: false
+Properties:
+
+Methods:
+  - Name: FindObjectsInArea
+    Description: Finds object in determinated area
+    ReturnType: table
+    Parameters:
+    - Name: AreaRect
+      Type: Rect
+    - Name: World
+      Type: Environment
+
+  - Name: FilterInformation
+    Description: Returns a filter information object which can be used to control what objects a raycast ignores or doesnt ignore
+    ReturnType: FilterInformation
+    Parameters:
+    - Name: FilterTable
+      Type: table
+    - Name: FilterType
+      Type: Enum
+
+  - Name: Raycast
+    Description: Shoots a ray from a origin point in a direction
+    ReturnType: Cast
+    Parameters:
+    - Name: Origin
+      Type: Vector3
+    - Name: Direction
+      Type: Vector3
+    - Name: World
+      Type: Environment
+    - Name: FilterInformation
+      Type: FilterInformation
+  
