@@ -1,0 +1,17 @@
+Name: Primitive
+Description: A 3d object with a set, builtin shape determined by its property
+Category: 3D
+BaseType: Drawable3D
+IsCreatable: true
+Properties:
+  - Name: Shape
+    IsSerialized: true
+    Setter: true
+    Type: Enum.Shape
+    Description: The current shape used by this object
+Methods:
+  - Name: EnableParticle
+    Description: If to enable particle systems for this object
+  - Name: CheckShape
+    Description: Called each frame to determine if the shape resource needs to be set
+    IsInternal: true

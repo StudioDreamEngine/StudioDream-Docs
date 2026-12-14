@@ -111,7 +111,7 @@ def generate(source: path.Path, target: path.Path):
 
             if ("Example" in prop.keys()):
                 append_line("### Example")
-                append_line("```lua\n"+prop["Example"]+"\n```")
+                append_line("```lua\n"+prop["Example"].replace("\\n", "\n")+"\n```")
             else:
                 append_line("")
 

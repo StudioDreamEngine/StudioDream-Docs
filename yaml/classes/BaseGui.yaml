@@ -41,26 +41,27 @@ Properties:
   
   - Name: AutomaticSize
     IsInternal: false
-    Type: Enum
+    Type: Enum.AutomaticSize
     Description: When index, sizes thing based on the position and size of the children
   
   - Name: SquareAxis
     IsInternal: false
-    Type: Enum
+    Type: Enum.SquareAxis
     Description: When index, sizes thing based on a square
   
   - Name: BlendMode
     IsInternal: false
-    Type: Enum
-    Description: Thing blending mode
+    Type: Enum.BlendMode
+    Description: Blending mode of this UI Object
   
   - Name: Active
     IsInternal: false
     Type: boolean
-    Description: Activates thing (Made for buttons or text input)
+    Description: If this object is actively responding to input (Used for buttons and text)
   
   - Name: AbsoluteLayer
     IsInternal: false
+    ReadOnly: true
     Type: number
     Description: The absolute layer of thing on screen
   
@@ -73,11 +74,6 @@ Properties:
     IsInternal: false
     Type: boolean
     Description: Locks mouse when dragging UI
-  
-  - Name: LockOrigin
-    IsInternal: false
-    Type: Vector2
-    Description: Locks mouse based on the Origin
   
   - Name: DontDraw
     IsInternal: false
