@@ -34,7 +34,7 @@ Properties:
   - Name: Percentage
     IsInternal: false
     Type: number
-    Description: Current Percentage of the bar
+    Description: Current Percentage of the bar, goes 0 to 1
 
   - Name: SlideAxis
     IsInternal: false

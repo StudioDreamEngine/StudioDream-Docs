@@ -64,105 +64,185 @@ Methods:
   - Name: OnReady
     IsInternal: true
     Description: Fired once the most basic parts of an object are initally configured (UUID, ClassName, API, Properties)
+  
   - Name: DefineAPI
     IsInternal: true
     Description: Fired only during API dump and after inital creation
+  
   - Name: AddPlaceholderSignal
     IsInternal: false
     Description: Inserts a signal on thing that gets automaticly disconnected when thing is destroyed
     Example: Object:AddPlaceholderSignal(Object.OnDestroy:Connect(function)\n print("Object is gone!")\n end)
+  
   - Name: ResourceRemoval
     IsInternal: true
     Description: Plays when the project resources are removed
+  
   - Name: GetPath
     IsInternal: false
     Description: Returns thing path
+    ReturnType: string
+
   - Name: SetAttribute
     IsInternal: false
     Description: Saves an attribute in attributes table
+    Parameters:
+    - Name: Name
+      Type: string
+    - Name: Value
+      Type: any
+
   - Name: GetAttribute
     IsInternal: false
     Description: Gets an Attribute, if it exists it will return whatever you saved on that attribute
-  - Name: GetAttribute
+    ReturnType: any
+
+  - Name: RemoveAttribute
     IsInternal: false
     Description: Removes an attribute in attributes table
+    
+
   - Name: Destroy
     IsInternal: false
     Description: Destroy the thing
     Example: Object:Destroy()\n Object = nil -- (For now the thing doesnt set their referenced value to nil when destroyed)\n --Or\n Object = Object:Destroy()
+  
   - Name: Clone
     IsInternal: false
     Description: Clones an thing and their children
+    ReturnType: Thing
+
   - Name: FindFirstAncestorOfClass
     IsInternal: false
     Description: Finds first ancestor that has the given class
+    Parameters:
+    - Name: Class
+      Type: string
+
   - Name: Is
     IsInternal: true
     Description: Checks if thing is the given thing
+    Parameters:
+    - Name: Thing
+      Type: Thing
+
   - Name: InTree
     IsInternal: false
     Description: Checks if thing is in the project tree
+    ReturnType: boolean
+
   - Name: GetParentCallback
     IsInternal: false
     Description: Gets the parent and returns it in the callback
+    ReturnType: Thing
+
   - Name: IsSerializable
     IsInternal: false
     Description: Checks if thing is truely serializable
+    ReturnType: boolean
+
   - Name: OnInitalParent
     IsInternal: true
     Description: Fired on inital parenting
+
   - Name: RemoveChild
     IsInternal: true
     Description: Remove child from thing
+
   - Name: RemoveParent
     IsInternal: true
     Description: Remove thing parent
+
   - Name: DescendantOf
     IsInternal: false
     Description: Checks if given thing a a descendant of thing
+    Parameters:
+    - Name: Thing
+      Type: Thing
+
   - Name: IsA
     IsInternal: false
     Description: Checks if thing is a class or if it extends from any other class
+    Parameters:
+    - Name: Class
+      Type: string
+
   - Name: GetChildren
     IsInternal: false
     Description: Gets thing children
+    ReturnType: table
+
   - Name: GetInterfaceChildren
     IsInternal: false
     Description: Gets thing interface children
+    ReturnType: table
+
   - Name: UpdateInterfaceChildren
     IsInternal: true
     Description: Updates thing interface children
+
   - Name: OnRemove
     IsInternal: true
     Description: Plays when the thing is getting removed
+
   - Name: GetDescendants
     IsInternal: false
     Description: Gets thing descendants
+    ReturnType: table
+
   - Name: GetDescendantTree
     IsInternal: false
     Description: Gets thing descendants as a table
+    ReturnType: table
+
   - Name: AncestorOf
     IsInternal: false
     Description: Checks if given descendant is a ancestor of thing
+    ReturnType: boolean
+    Parameters:
+    - Name: Descendant
+      Type: Thing
+
   - Name: FindFirstChildOfClass
     IsInternal: false
     Description: Finds first child that has the given class
+    ReturnType: Thing
+    Parameters:
+    - Name: Class
+      Type: string
+
   - Name: GetChildrenByIsA
     IsInternal: false
     Description: Gets all children that have the same class as the given class
+    ReturnType: table
+    Parameters:
+    - Name: Class
+      Type: string
+
   - Name: FindFirstChild
     IsInternal: false
     Description: Find first child that has the matching given name
+    ReturnType: Thing
+    Parameters:
+    - Name: Name
+      Type: string
+
   - Name: ClearAllChildren
     IsInternal: false
     Description: Clears all children of thing, has a filter that ignores the children that has the matching name on the given filter
     Example: Object:ClearAllChildren({"ChildNameHere","EpicObject","Luz"})
+    Parameters:
+    - Name: Names
+      Type: table
+
   - Name: Update
     IsInternal: true
     Description: Called during object update
+
   - Name: PostUpdate
     IsInternal: true
     Description: Called during object update
+    
   - Name: Invalidate
     IsInternal: true
     Description: Called during object update
