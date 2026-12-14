@@ -49,7 +49,7 @@ def define_env(env):
 
 
     """
-    Used to generate the "Inherited from" links in the documentation.
+    Used to generate the "Extends from" links in the documentation.
     This runs custom logic to find the correct link for a given class name,
     as the class name is not always equivalent to the markdown file's path.
 
@@ -57,13 +57,13 @@ def define_env(env):
     """
     @env.macro
     def inherits(className):
-        return "Inherits %s\n{ data-search-exclude }" % (getClassLink(className))
+        return "Extends from %s\n{ data-search-exclude }" % (getClassLink(className))
 
     @env.macro
     def inherited_by(classNames):
         print(classNames)
         links = ", ".join(getClassLink(name) for name in classNames)
-        return "Inherited by %s\n{ data-search-exclude }" % links
+        return "Extended by %s\n{ data-search-exclude }" % links
 
     @env.macro
     def directory(category):
@@ -121,6 +121,13 @@ def define_env(env):
     @env.macro
     def readonly():
         return "!!! warning \"This property is read-only and cannot be modified.\""
+
+    @env.macro
+    def experimental():
+        return """<div data-search-exclude markdown>
+!!! warning "Experimental thing"
+    This thing still have alot of known issues, we do not recomend using it, as it is in a experiment phase.
+</div>"""
 
     @env.macro
     def classLink(className):
