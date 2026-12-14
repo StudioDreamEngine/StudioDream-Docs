@@ -3,6 +3,7 @@ Description: Viewport used to render UI things, Renders everything under it or u
 Category: UI
 BaseType: Viewport2D
 IsAbstract: false
+IsCreatable: true
 Properties:
 
   - Name: MousePosition

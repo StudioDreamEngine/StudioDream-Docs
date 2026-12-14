@@ -107,15 +107,15 @@ def define_env(env):
         return """<div data-search-exclude markdown>
 
 !!! warning "Not newable"
-    This object cannot be created by scripts.
+    This Thing cannot be created by scripts.
 
     </div>"""
 
     @env.macro
     def abstract():
         return """<div data-search-exclude markdown>
-!!! danger "Abstract Object"
-    This object exists only to serve as a foundation for other objects. It cannot be accessed directly, but its properties are documented below.
+!!! danger "Abstract Thing"
+    This Thing exists only to serve as a foundation for other Things. It cannot be accessed directly, but its properties are documented below.
 </div>"""
 
     @env.macro

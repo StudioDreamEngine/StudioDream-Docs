@@ -140,6 +140,12 @@ def generate(source: path.Path, target: path.Path):
             append_line(get_default(method, "Description", "Missing Documentation!"))
             append_line("")
 
+            if ("Example" in method.keys()):
+                append_line("### Example")
+                append_line("```lua\n"+method["Example"].replace("\\n", "\n")+"\n```")
+            else:
+                append_line("")
+
         signals = ("Signals" in file_yaml) and file_yaml["Signals"] or []
 
         if len(signals) > 0:

@@ -2,6 +2,7 @@ Name: Image2D
 Description: Basic text thing
 Category: UI
 BaseType: Square
+IsCreatable: true
 IsAbstract: false
 Properties:
 

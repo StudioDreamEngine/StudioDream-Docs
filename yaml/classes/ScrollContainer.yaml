@@ -3,6 +3,7 @@ Description: ScrollContainer is a Viewport that can scroll
 Category: UI
 BaseType: ViewportLite
 IsAbstract: false
+IsCreatable: true
 Properties:
 
   - Name: ScrollTarget

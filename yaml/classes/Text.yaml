@@ -3,6 +3,7 @@ Description: Basic text thing
 Category: UI
 BaseType: Square
 IsAbstract: false
+IsCreatable: true
 Properties:
 
   - Name: TextSize
@@ -26,10 +27,10 @@ Properties:
     Description: Thing current font, Uses studio default if doesnt have one set
 
   - Name: Alignment
+    Example: Object.Alignment = Enum.Alignment.Center\n--Or\nObject.Alignment = Vector2.new(0.5,0.5)
     IsInternal: false
     Type: Enum
     Description: Text alignment, can also be customized if u give it a Vector2
-    Example: Object.Alignment = Enum.Alignment.Center\n --Or\n Object.Alignment = Vector2.new(0.5,0.5)
 
   - Name: FilterType
     IsInternal: false

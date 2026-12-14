@@ -3,6 +3,7 @@ Description: Image2D thing but clickable
 Category: UI
 BaseType: Image2D
 IsAbstract: false
+IsCreatable: true
 Properties:
 
   - Name: Clicked
@@ -14,11 +15,6 @@ Properties:
     IsInternal: false
     Type: Signal
     Description: Invoked when user right clicks on thing
-
-  - Name: Released
-    IsInternal: false
-    Type: Signal
-    Description: Invoked when user releases clicking
 
   - Name: Released
     IsInternal: false

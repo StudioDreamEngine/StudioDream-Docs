@@ -3,6 +3,7 @@ Description: Text thing but writable
 Category: UI
 BaseType: Text
 IsAbstract: false
+IsCreatable: true
 Properties:
 
   - Name: Hovering

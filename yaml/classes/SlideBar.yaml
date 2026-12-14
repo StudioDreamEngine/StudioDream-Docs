@@ -3,6 +3,7 @@ Description: An square that is draggable on X and Y side
 Category: UI
 BaseType: Square
 IsAbstract: false
+IsCreatable: true
 Properties:
 
   - Name: StartHolding

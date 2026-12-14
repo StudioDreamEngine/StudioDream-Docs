@@ -70,9 +70,9 @@ Methods:
     Description: Fired only during API dump and after inital creation
   
   - Name: AddPlaceholderSignal
+    Example: Object:AddPlaceholderSignal(Object.OnDestroy:Connect(function)\nprint('Object is gone!')\nend)
     IsInternal: false
     Description: Inserts a signal on thing that gets automaticly disconnected when thing is destroyed
-    Example: Object:AddPlaceholderSignal(Object.OnDestroy:Connect(function)\n print("Object is gone!")\n end)
   
   - Name: ResourceRemoval
     IsInternal: true
@@ -103,9 +103,9 @@ Methods:
     
 
   - Name: Destroy
+    Example: Object:Destroy()\nObject = nil -- (For now the thing doesnt set their referenced value to nil when destroyed)\n--Or\nObject = Object:Destroy()
     IsInternal: false
     Description: Destroy the thing
-    Example: Object:Destroy()\n Object = nil -- (For now the thing doesnt set their referenced value to nil when destroyed)\n --Or\n Object = Object:Destroy()
   
   - Name: Clone
     IsInternal: false
@@ -242,7 +242,7 @@ Methods:
   - Name: PostUpdate
     IsInternal: true
     Description: Called during object update
-    
+
   - Name: Invalidate
     IsInternal: true
     Description: Called during object update

@@ -3,6 +3,7 @@ Description: Text thing but clickable
 Category: UI
 BaseType: Text
 IsAbstract: false
+IsCreatable: true
 Properties:
 
   - Name: HoverColorMultiplier
@@ -29,11 +30,6 @@ Properties:
     IsInternal: false
     Type: Signal
     Description: Invoked when user right clicks on thing
-
-  - Name: Released
-    IsInternal: false
-    Type: Signal
-    Description: Invoked when user releases clicking
 
   - Name: Released
     IsInternal: false
