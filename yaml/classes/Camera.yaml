@@ -1,0 +1,29 @@
+Name: Camera
+Description: A camera object, used for handling where you are currently looking within an Environment.
+Category: 3D
+BaseType: Transformable3D
+IsCreatable: true
+Properties:
+  - Name: FieldOfView
+    HasSetter: true
+    Type: number
+  - Name: Viewport
+    Type: Viewport3D
+    HasGetter: true
+    Description: The Viewport3D this camera is using for its calculations
+  - Name: Near
+    Type: number
+    HasSetter: true
+    Description: The near plane of the camera.
+  - Name: Far
+    Type: number
+    HasSetter: true
+    Description: The far plane of the camera.
+  - Name: Size
+    HasSetter: true
+  - Name: AspectRatio
+    HasSetter: true
+  - Name: Orthographic
+    Type: bool
+    Description: If the camera is using orthographic or perspective projection
+    Experimental: true

@@ -3,7 +3,6 @@ Description: A 3d object with a mesh assigned to it.
 Category: 3D
 BaseType: Drawable3D
 IsCreatable: true
-IsCreatable: true
 Properties:
   - Name: Resource
     IsSerialized: true

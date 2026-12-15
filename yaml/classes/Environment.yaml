@@ -1,0 +1,4 @@
+Name: Environment
+Description: An object that holds and maintains a 3D world, including its Physics and Rendering
+Category: Containers
+BaseType: ViewportContainer
