@@ -24,7 +24,7 @@ Methods:
       Type: Enum
 
   - Name: Raycast
-    Description: Shoots a ray from a origin point in a direction
+    Description: Shoots a ray from a origin point in a direction (It is reccommended to use Environment:Raycast() when possible)
     ReturnType: Cast
     Parameters:
     - Name: Origin
@@ -32,7 +32,7 @@ Methods:
     - Name: Direction
       Type: Vector3
     - Name: World
-      Type: Environment
+      Type: table[Drawable3D]
     - Name: FilterInformation
       Type: FilterInformation
   

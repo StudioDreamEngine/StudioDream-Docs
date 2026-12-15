@@ -20,26 +20,6 @@ Properties:
     IsInternal: false
     Type: Signal
     Description: If thing parent changed
-  - Name: ChildrenChanged
-    IsInternal: false
-    Type: Signal
-    Description: If a thing children changed
-  - Name: ChildrenChanged
-    IsInternal: false
-    Type: Signal
-    Description: If a thing children changed
-  - Name: PropertyChanged
-    IsInternal: false
-    Type: Signal
-    Description: If any property of the thing changed
-  - Name: AttributeChanged
-    IsInternal: false
-    Type: Signal
-    Description: If an attribute of the thing changed
-  - Name: OnDestroy
-    IsInternal: false
-    Type: Signal
-    Description: When thing is destroyed
   - Name: Children
     IsInternal: true
     Type: table
@@ -246,3 +226,16 @@ Methods:
   - Name: Invalidate
     IsInternal: true
     Description: Called during object update
+Signals:
+  - Name: ChildrenChanged
+    IsInternal: false
+    Description: If a thing children changed
+  - Name: PropertyChanged
+    IsInternal: false
+    Description: If any property of the thing changed
+  - Name: AttributeChanged
+    IsInternal: false
+    Description: If an attribute of the thing changed
+  - Name: OnDestroy
+    IsInternal: false
+    Description: When thing is destroyed
