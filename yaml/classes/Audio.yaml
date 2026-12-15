@@ -1,0 +1,81 @@
+Name: Audio
+Description: Its an Audio, can play a sound on 3D space too
+Category: Sound
+BaseType: Thing
+IsAbstract: false
+IsCreatable: true
+Properties:
+
+  - Name: Playing
+    ReadOnly: true
+    Type: boolean
+    Description: If the audio is playing
+
+  - Name: DoesLoop
+    Type: boolean
+    Description: If the audio loops
+
+  - Name: Volume
+    Type: number
+    Description: The volume of the audio
+
+  - Name: Velocity
+    Type: number
+    Description: The velocity of the audio
+
+  - Name: Duration
+    Type: number
+    Description: The duration of the audio in seconds
+
+  - Name: TimePosition
+    Type: number
+    Description: The current time position of the audio in seconds
+
+  - Name: IsSpaceRelative
+    Type: boolean
+    Description: If true, the audio will be space relative
+
+  - Name: FilterPass
+    Type: Enum
+    Description: The current filter pass of the audio
+
+  - Name: Loudness
+    Type: number
+    ReadOnly: true
+    Description: The current loudness of the audio
+
+  - Name: StoppedPlaying
+    Type: Signal
+    Description: Invokes when audio ends
+
+Methods:
+
+  - Name: Play
+    Description: Plays the audio
+    #Parameters: 
+    #  - Name: Object
+    #    Description: The target object
+    #    Type: Thing
+
+  - Name: Rewind
+    Description: Rewinds the audio back to the start
+
+  - Name: Stop
+    Description: Stops the audio
+
+  - Name: Pause
+    Description: Pauses the audio
+
+  - Name: SetEffect
+    Description: Sets an Effect type on audio
+    Parameters: 
+      - Name: Effect
+        Description: The effect being added
+        Type: Effect
+
+  - Name: RemoveEffect
+    Description: Removes an Effect by name
+    Parameters: 
+      - Name: Name
+        Description: The effect name
+        Type: string

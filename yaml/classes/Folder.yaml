@@ -1,0 +1,16 @@
+Name: Folder
+Description: Thing used for organization
+Category: Misc
+BaseType: Thing
+IsAbstract: false
+IsCreatable: true
+Properties:
+
+  - Name: LockObjectsIn
+    ReadOnly: true
+    Type: boolean
+    Description: Still in the works, does nothing for now
+
+  - Name: IconColor
+    Type: Color
+    Description: The folder icon color

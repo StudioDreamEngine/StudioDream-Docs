@@ -1,0 +1,28 @@
+Name: Line
+Description: A raw drawing of a line in 3D space
+Category: 3D
+BaseType: Thing
+IsAbstract: false
+IsCreatable: true
+Properties:
+
+  - Name: StartPosition
+    Type: Vector3
+    Description: The line start position point
+
+  - Name: EndPosition
+    Type: Vector3
+    Description: The line end position point
+
+  - Name: Width
+    Type: Vector3
+    Description: The width of the line
+
+  - Name: LineStyle
+    HasSetter: true
+    Type: Enum
+    Description: How the line should be drawn
+
+  - Name: LineColor
+    Type: Color
+    Description: The color of the line

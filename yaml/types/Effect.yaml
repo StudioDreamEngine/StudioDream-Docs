@@ -1,0 +1,24 @@
+Name: Effect
+Description: Object used to apply effects on things, use Effect.NewAudio() to create a audio effect
+Category: Effect
+IsCreatable: false
+BaseType: Object
+
+Properties:
+  - Name: Name
+    Type: string
+    ReadOnly: true
+    Description: Name of the audio, if you are setting this to an audio, make sure to not add repeated names, or it will override the old effect
+    Example: local Effect = Effect.NewAudio("Music","Reverb")\nEffect.Settings.AirAbsorption = 0.5\nAudioThing:SetEffect(Effect)\n\nlocal NewEffect = Effect.NewAudio("Music","Chorus")\nAudioThing:SetEffect(NewEffect) -- Overrides previous effect because of the name
+
+  - Name: EffectType
+    Type: string
+    ReadOnly: true
+    Description: EffectType choosen, all effects you can use is listed on https://love2d.org/wiki/EffectType
+
+  - Name: Settings
+    Type: table
+    Description: Settings of the current choosen effect type
+
+
+  

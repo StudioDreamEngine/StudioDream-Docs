@@ -1,0 +1,43 @@
+Name: Sky
+Description: Sky setting thing, should be used together with Lighting
+Category: Lighting
+BaseType: Thing
+IsAbstract: false
+IsCreatable: true
+Properties:
+
+  - Name: Sun
+    Type: Resource
+    Description: The sun resource image
+
+  - Name: Moon
+    Type: Resource
+    Description: The moon resource image
+
+  - Name: Time
+    Type: number
+    Description: The time of day
+
+  - Name: Latitude
+    Type: number
+    Description: The latitude of the celestials, recomend using math.pi to modify this
+
+  - Name: SunColor
+    Type: Color
+    Description: The color of the sun light
+
+  - Name: MoonColor
+    Type: Color
+    Description: The color of the moon light
+
+  - Name: MoonBrightness
+    Type: number
+    Description: The brightness of the moon light
+
+  - Name: SunBrightness
+    Type: number
+    Description: The brightness of the sun light
+
+  - Name: Sky
+    Type: Resource
+    Description: The sky resource image
