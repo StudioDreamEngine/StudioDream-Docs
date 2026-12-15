@@ -1,0 +1,8 @@
+Name: ParentOverride
+Description: A more advanced override where all children of the parent are affected
+Developer: true
+Category: Overrides
+BaseType: BaseOverride
+Methods:
+  - Name: Bind
+    Description: Binds this override to all children of the parent.

@@ -119,6 +119,13 @@ def define_env(env):
 </div>"""
 
     @env.macro
+    def developer():
+        return """<div data-search-exclude markdown>
+!!! warning "Developer-Centric"
+    The documentation for this thing is not very applicable to the regular user, serving largely as documentation for developers.
+</div>"""
+
+    @env.macro
     def readonly():
         return "!!! warning \"This property is read-only and cannot be modified.\""
 

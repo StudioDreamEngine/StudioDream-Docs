@@ -1,0 +1,8 @@
+Name: ChildOverride
+Description: A type of override where only the parent is affected
+Developer: true
+Category: Overrides
+BaseType: BaseOverride
+Methods:
+  - Name: Bind
+    Description: Binds this override to the parent.

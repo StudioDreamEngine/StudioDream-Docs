@@ -88,6 +88,10 @@ def generate(source: path.Path, target: path.Path):
             append_line("{{ abstract() }}")
             append_line("")
 
+        if get_default(file_yaml, "Developer"):
+            append_line("{{ developer() }}")
+            append_line("")
+
         if not get_default(file_yaml, "IsCreatable"):
             append_line("{{ notnewable() }}")
             append_line("")

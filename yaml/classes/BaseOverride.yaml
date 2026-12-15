@@ -1,0 +1,39 @@
+Name: BaseOverride
+Description:  The base object for the override system, The override system enables you to have a group of objects where a certain property is controled by something else rather than what actually controls said property, more info is in the source file for the Thing class.
+Developer: true
+Category: Overrides
+BaseType: ChildOverride
+Properties:
+  - Name: OverrideProperties
+    IsInternal: true
+    Description: This is the list of properties that this override will have control over when its binded to an object.
+  - Name: ObjectFilter
+    IsInternal: true
+    Description: Only objects of this type can be binded to by this Override
+  - Name: ParentFilter
+    IsInternal: true
+    IsInternal: Only objects of this type that this override is PARENTED to will enable this override to function
+Methods:
+  - Name: Bind
+    Description: Virtual function used by classes extending from this class, Called when parent is set.
+  - Name: BindObject
+    Description: Bind a single object to this override, making all specified properties controllable by this override.
+  - Name: Unbind
+    Description: Unbind all objects from this override, Called when parent is set.
+  - Name: UnbindObject
+    Description: Unbind a single object, freeing it from these overrides.
+  - Name: SetOverride
+    Description: Shortcut function to set an override for an object
+    Parameters: 
+      - Name: Object
+        Description: The target object
+        Type: Thing
+      - Name: Property
+        Description: The target property name
+        Type: string
+      - Name: Value
+        Description: The value to set the property to
+        Type: any
+      - Name: DontUpdate
+        Type: bool
+        Description: If this should call the respective updator function for the override or not.

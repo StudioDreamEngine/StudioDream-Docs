@@ -2,3 +2,44 @@ Name: Environment
 Description: An object that holds and maintains a 3D world, including its Physics and Rendering
 Category: Containers
 BaseType: ViewportContainer
+Properties:
+  - Name: Camera
+    Type: Camera
+    IsSerialized: true
+    Description: The current camera being used for rendering this Environment
+  - Name: StepPhysics
+    Type: bool
+    IsInternal: true
+    Description: If physics are currently being stepped, set to true once project starts running
+  - Name: PausePhysics
+    Type: bool
+    IsSerialized: true
+    Description: If to pause the current physics simulation or not, useful for pause features
+  - Name: CollisionSteps
+    Type: bool
+    Description: The amount of collision steps to take during a step of the physics simulation
+  - Name: Gravity
+    HasSetter: true
+    Type: Vector3
+  - Name: Objects
+    IsInternal: true
+    Description: A table of all objects within this world, used as the world argument in SpatialService:Raycast currently.
+  - Name: Lights
+    IsInternal: true
+    Description: A table of all lights within this world
+  - Name: DisplayList
+    IsInternal: true
+    Description: A table of all lines to draw onscreen in this world
+Methods:
+  - Name: Raycast
+    Description: Shortcut function to raycast using the objects in this world
+    ReturnType: CastResult
+  - Name: ManageWorldChildren
+    IsInternal: true
+    Description: Called each frame to setup all objects in their respective tables (Objects, Lights and DisplayList)
+  - Name: ManageWorldHierachy
+    IsInternal: true
+    Description: Wrapper function for ManageWorldChildren
+  - Name: CanStep
+    ReturnType: bool
+    Description: Returns if this Environment object should be stepping its physics
