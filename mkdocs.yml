@@ -16,7 +16,7 @@ theme:
   custom_dir: docs/theme
   logo: theme/logo.svg
   font:
-    text: Roboto
+    text: Arimo
   palette:
     - scheme: slate
       primary: indigo
