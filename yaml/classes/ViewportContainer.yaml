@@ -1,0 +1,7 @@
+Name: ViewportContainer
+Description: An object that holds the contents of a viewport that can be used in a viewport's "RenderContainer" property.
+Category: Containers
+BaseType: Thing
+Properties:
+  - Name: Adornee
+    Description: The object this container prioritizes, this is changed when a rendercontainer is set ONLY if there is no set adornee.
