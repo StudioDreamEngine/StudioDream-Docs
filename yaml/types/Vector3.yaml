@@ -1,6 +1,7 @@
 Name: Vector3
 Description: StudioDream Vector3
 Category: Basic
+BaseType: Object
 IsCreatable: true
 Properties:
   - Name: X

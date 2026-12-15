@@ -177,6 +177,12 @@ def generate(source: path.Path, target: path.Path):
             append_line(get_default(signal, "Description", "Missing Documentation!"))
             append_line("")
 
+            if ("Example" in signal.keys()):
+                append_line("### Example")
+                append_line("```lua\n"+signal["Example"].replace("\\n", "\n")+"\n```")
+            else:
+                append_line("")
+
         #print(mk)
 
         parent_path = target_path.parent 

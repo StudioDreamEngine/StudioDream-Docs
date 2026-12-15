@@ -1,6 +1,7 @@
 Name: Tween
 Description: Given object when user creates a tween in TweenService 
 Category: Animation
+BaseType: Object
 Properties:
   - Name: Group
     ReadOnly: true

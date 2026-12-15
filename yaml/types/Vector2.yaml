@@ -1,6 +1,7 @@
 Name: Vector2
 Description: StudioDream Vector2
 Category: Basic
+BaseType: Object
 IsCreatable: true
 Properties:
   - Name: X
