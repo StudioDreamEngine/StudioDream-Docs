@@ -1,0 +1,29 @@
+Name: ListLayout
+Description: Sorts all parent children in a list
+Category: Overrides
+BaseType: ParentOverride
+IsAbstract: false
+IsCreatable: true
+Properties:
+
+  - Name: Direction
+    Type: Enum
+    Description: The direction the sort will take
+
+  - Name: Alignment
+    Type: Enum
+    Description: The alignment of the sort
+
+  - Name: Reverse
+    Type: boolean
+    Description: If the sort is reversed
+
+  - Name: Padding
+    Type: number
+    Description: How much space has between sorted children
+
+  - Name: SortMode
+    Type: Enum
+    Description: The sort mode of the Object
+
+    

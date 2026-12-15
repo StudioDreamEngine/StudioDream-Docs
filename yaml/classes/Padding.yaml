@@ -1,0 +1,16 @@
+Name: Padding
+Description: Makes all padding parent children have border padding
+Category: Overrides
+BaseType: ChildOverride
+IsAbstract: false
+IsCreatable: true
+Properties:
+
+  - Name: PaddingY
+    Type: number
+    Description: How much it pads on Y axis, it uses pixels
+
+  - Name: PaddingX
+    Type: number
+    Description: How much it pads on X axis, it uses pixels
+
