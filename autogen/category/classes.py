@@ -130,8 +130,9 @@ def generate(source: path.Path, target: path.Path):
 
             for param in parameters:
                 optional = get_default(param, "IsOptional")
+                desc = get_default(param, "Description", "")
 
-                params.append(f"{param["Name"]};{param["Type"]}{optional and "?" or ""}")
+                params.append(f"{param["Name"]};{param["Type"]}{optional and "?" or ""};{desc}")
 
             method["IsAccessible"] = True
 

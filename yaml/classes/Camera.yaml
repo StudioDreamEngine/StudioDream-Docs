@@ -6,6 +6,7 @@ IsCreatable: true
 Properties:
   - Name: FieldOfView
     HasSetter: true
+    IsSerialized: true
     Type: number
   - Name: Viewport
     Type: Viewport3D
@@ -14,16 +15,75 @@ Properties:
   - Name: Near
     Type: number
     HasSetter: true
+    IsSerialized: true
     Description: The near plane of the camera.
   - Name: Far
     Type: number
     HasSetter: true
+    IsSerialized: true
     Description: The far plane of the camera.
   - Name: Size
     HasSetter: true
+    IsSerialized: true
   - Name: AspectRatio
     HasSetter: true
+    IsSerialized: true
   - Name: Orthographic
     Type: bool
+    IsSerialized: true
     Description: If the camera is using orthographic or perspective projection
     Experimental: true
+  - Name: MouseRay
+    HasGetter: true
+    Description: Get the mouse ray from the camera, updated every frame
+Methods:
+  - Name: RayDirectionToPlane
+    Description: Get the result of a ray-plane intersection from world space
+    Parameters:
+      - Name: PlaneOrigin
+        Type: Vector3
+        Description: Where the plane is in 3d space
+      - Name: PlaneAxis
+        Type: Vector3
+        Description: The normal of the plane
+      - Name: RayDirection
+        Type: Vector3
+        Description: The direction of the ray in 3d space. The origin is the position of the camera
+  - Name: LocalRayDirectionToPlane
+    Description: Get the result of a ray-plane intersection from local space
+    Parameters:
+      - Name: PlaneOrigin
+        Type: Vector3
+        Description: Refer to above
+      - Name: PlaneAxis
+        Type: Vector3
+        Description: Refer to above
+      - Name: RayDirection
+        Type: Vector3
+        Description: Refer to above
+  - Name: GetFocalLength
+    ReturnType: number
+    Description: Get the focal lengh of the Camera in units, calculated as the tangent of half the FOV
+  - Name: VectorToWorldSpace
+    ReturnType: Vector3
+    Parameters:
+      - Name: Vector
+        Type: Vector3
+  - Name: WorldToScreenPoint
+    Description: Calculate the position of a Vector in world space to where it would be on the screen, in the same way objects are projected
+    ReturnType: Vector3
+    Parameters:
+      - Name: Vector
+        Type: Vector3
+  - Name: LocalToScreenPoint
+    Description: Calculate the position of a Vector in local space to where it would be on the screen, in the same way objects are projected
+    ReturnType: Vector3
+    Parameters:
+      - Name: Vector
+        Type: Vector3
+  - Name: ScreenToWorldSpace
+    Description: Take a position on screen and return a ray direction of where it would land in 3d space
+    ReturnType: Vector3
+    Parameters:
+      - Name: Vector
+        Type: Vector2

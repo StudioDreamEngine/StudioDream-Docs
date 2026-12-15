@@ -267,8 +267,14 @@ def method(name):
             sections = v.split(';')
             if len(sections) == 1:
                 sections.insert(0, "")
+                sections.insert(0, "")
             param_name = sections[0].strip()
             param_type = sections[1].strip()
+            param_desc = ""
+
+            if sections[2] != "":
+                param_desc = sections[2]
+                param_desc = " - "+param_desc+" "
 
             parts = param_type.split('=')
             if len(parts) > 0:
@@ -284,11 +290,11 @@ def method(name):
 
             optional_msg = ""
             if "?" in param_name:
-                optional_msg = " - this parameter is optional"
+                optional_msg = "(This parameter is optional)"
                 param_name = param_name.replace('?','')
 
             if param_name != "":
-                v = "%s [ %s ]%s" % (param_name, param_type, optional_msg)
+                v = "%s [ %s ]%s %s" % (param_name, param_type, param_desc, optional_msg)
             else:
                 v = param_type
 

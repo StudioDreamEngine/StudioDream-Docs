@@ -1,0 +1,118 @@
+Name: Vector2
+Description: StudioDream Vector2
+Category: Basic
+IsCreatable: true
+Properties:
+  - Name: X
+    IsInternal: false
+    Type: number
+    Description: X axis of the vector
+
+  - Name: Y
+    IsInternal: false
+    Type: number
+    Description: Y axis of the vector
+
+  #- Name: xAxis
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a vector with only x axis on
+  #  Example: Vector3.xAxis -- 1,0,0
+
+  #- Name: yAxis
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a vector with only y axis on
+  #  Example: Vector3.yAxis -- 0,1,0
+
+  #- Name: zAxis
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a vector with only z axis on
+  #  Example: Vector3.zAxis -- 0,0,1
+
+  #- Name: plane
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a plane vector, with no y axis on
+  #  Example: Vector3.plane -- 1,0,1
+
+  #- Name: zero
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a vector with no axis on
+  #  Example: Vector3.zero -- 0,0,0
+
+  #- Name: one
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a vector with all axis on
+  #  Example: Vector3.one -- 1,1,1
+
+Methods:
+  - Name: Copy
+    Description: Returns a copy of the current vector
+    ReturnType: Vector2
+
+  - Name: Lerp
+    Description: Returns a transitional vector between two vectors based on Alpha
+    ReturnType: Vector2
+    Parameters:
+    - Name: SecondVector
+      Type: Vector2
+    - Name: Alpha
+      Type: number
+
+  - Name: Unit
+    Description: Returns a normalized version of the vector where direction is kept, but its magnitude is 1
+    ReturnType: Vector2
+
+  - Name: Dot
+    Description: Returns the [Dot](https://en.wikipedia.org/wiki/Dot_product) product of two vectors
+    ReturnType: Vector2
+    Parameters:
+    - Name: OtherVector
+      Type: Vector2
+
+  - Name: Is
+    Description: Checks if current vector is equal then the given vector
+    ReturnType: Vector2
+    Parameters:
+    - Name: OtherVector
+      Type: Vector2
+
+  - Name: Magnitude
+    Description: Returns the length of the vector
+    ReturnType: Vector2
+
+  - Name: Axis
+    Description: Return the sum of all axises, useful for getting the value of one axis if all other axises should be zero
+    ReturnType: number
+
+  - Name: Round
+    Description: Returns a rounded version of current vector
+    ReturnType: Vector2
+
+  - Name: Abs
+    Description: Return a version of the vector with the absolute values of every axis
+    ReturnType: Vector2
+
+  #- Name: new
+  #  Dot: true
+  #  Description: Creates a Vector3
+  #  ReturnType: Vector3
+  #  Parameters:
+  #  - Name: X
+  #    Type: number
+  #  - Name: Y
+  #    Type: number
+  #  - Name: Z
+  #    Type: number
+#
+  #- Name: FromString
+  #  Dot: true
+  #  Description: Converts string to a Vector3
+  #  ReturnType: Vector3
+  #  Example: Vector3.FromString("10,10,0") -- Basically Vector3.new(10,10,0)
+
+  

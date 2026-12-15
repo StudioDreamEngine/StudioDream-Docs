@@ -18,41 +18,41 @@ Properties:
     Type: number
     Description: Z axis of the vector
 
-  - Name: xAxis
-    IsInternal: false
-    Type: Vector3
-    Description: Returns a vector with only x axis on
-    Example: Vector3.xAxis -- 1,0,0
+  #- Name: xAxis
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a vector with only x axis on
+  #  Example: Vector3.xAxis -- 1,0,0
 
-  - Name: yAxis
-    IsInternal: false
-    Type: Vector3
-    Description: Returns a vector with only y axis on
-    Example: Vector3.yAxis -- 0,1,0
+  #- Name: yAxis
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a vector with only y axis on
+  #  Example: Vector3.yAxis -- 0,1,0
 
-  - Name: zAxis
-    IsInternal: false
-    Type: Vector3
-    Description: Returns a vector with only z axis on
-    Example: Vector3.zAxis -- 0,0,1
+  #- Name: zAxis
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a vector with only z axis on
+  #  Example: Vector3.zAxis -- 0,0,1
 
-  - Name: plane
-    IsInternal: false
-    Type: Vector3
-    Description: Returns a plane vector, with no y axis on
-    Example: Vector3.plane -- 1,0,1
+  #- Name: plane
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a plane vector, with no y axis on
+  #  Example: Vector3.plane -- 1,0,1
 
-  - Name: zero
-    IsInternal: false
-    Type: Vector3
-    Description: Returns a vector with no axis on
-    Example: Vector3.zero -- 0,0,0
+  #- Name: zero
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a vector with no axis on
+  #  Example: Vector3.zero -- 0,0,0
 
-  - Name: one
-    IsInternal: false
-    Type: Vector3
-    Description: Returns a vector with all axis on
-    Example: Vector3.one -- 1,1,1
+  #- Name: one
+  #  IsInternal: false
+  #  Type: Vector3
+  #  Description: Returns a vector with all axis on
+  #  Example: Vector3.one -- 1,1,1
 
 Methods:
   - Name: Copy
@@ -60,14 +60,14 @@ Methods:
     ReturnType: Vector3
 
   - Name: Angle
-    Description: Returns a angle version of the given vector
+    Description: Returns the angle between two vectors
     ReturnType: number
     Parameters:
     - Name: SecondVector
       Type: Vector3
 
   - Name: Lerp
-    Description: Returns a transitional vector between vector alpha
+    Description: Returns a transitional vector between two vectors based on Alpha
     ReturnType: Vector3
     Parameters:
     - Name: SecondVector
@@ -76,48 +76,49 @@ Methods:
       Type: number
 
   - Name: Merge
-    Description: Merges current and given vector
+    Description: Merge this vector and another vector, where every axis will use the corresponding axis with the highest value
     ReturnType: Vector3
     Parameters:
     - Name: OtherVector
       Type: Vector3
 
   - Name: Unit
-    Description: Returns a unit version of current vector
+    Description: Returns a normalized version of the vector where direction is kept, but its magnitude is 1
     ReturnType: Vector3
 
   - Name: Limit
-    Description: Returns a vector limited based my their magnitude
+    Description: Returns a vector where if the distance between this vector and another vector is over limit, this vector is limited in length
     ReturnType: Vector3
+    Parameters:
+      - Name: Vector
+        Type: Vector3
+      - Name: Limit
+        Type: number
 
   - Name: Cross
-    Description: idk how to explain this sorry
+    Description: Returns the [Cross](https://en.wikipedia.org/wiki/Cross_product) product of two vectors
     ReturnType: Vector3
     Parameters:
     - Name: OtherVector
       Type: Vector3
 
   - Name: Dot
-    Description: idk how to explain this sorry
+    Description: Returns the [Dot](https://en.wikipedia.org/wiki/Dot_product) product of two vectors
     ReturnType: Vector3
     Parameters:
     - Name: OtherVector
       Type: Vector3
 
-  - Name: Simple
-    Description: idk how to explain this sorry
-    ReturnType: Vector3
-
   - Name: Deg
-    Description: Returns a degree version of current vector
+    Description: Returns a version of the vector where all axises are converted from degrees to radians
     ReturnType: Vector3
 
   - Name: Rad
-    Description: Returns a radian version of current vector
+    Description: Returns a version of the vector where all axises are converted from radian to degrees
     ReturnType: Vector3
 
   - Name: Tangents
-    Description: Returns a tangent version of current vector
+    Description: Returns a version of the vector where every axis is the inverse tangent of the opposite axises
     ReturnType: Vector3
 
   - Name: Is
@@ -128,11 +129,11 @@ Methods:
       Type: Vector3
 
   - Name: Magnitude
-    Description: Returns a magnitude version of current vector
+    Description: Returns the length of the vector
     ReturnType: Vector3
 
   - Name: Axis
-    Description: idk how to explain this sorry
+    Description: Return the sum of all axises, useful for getting the value of one axis if all other axises should be zero
     ReturnType: number
 
   - Name: Round
@@ -140,39 +141,32 @@ Methods:
     ReturnType: Vector3
 
   - Name: Abs
-    Description: idk how to explain this sorry
+    Description: Return a version of the vector with the absolute values of every axis
     ReturnType: Vector3
 
-  - Name: Abs
-    Description: idk how to explain this sorry
-    ReturnType: Vector3
-
-  - Name: new
-    Dot: true
-    Description: Creates a Vector3
-    ReturnType: Vector3
-    Parameters:
-    - Name: X
-      Type: number
-    - Name: Y
-      Type: number
-    - Name: Z
-      Type: number
-
-  - Name: FromString
-    Dot: true
-    Description: Converts string to a Vector3
-    ReturnType: Vector3
-    Example: Vector3.FromString("10,10,0") -- Basically Vector3.new(10,10,0)
+  #- Name: new
+  #  Dot: true
+  #  Description: Creates a Vector3
+  #  ReturnType: Vector3
+  #  Parameters:
+  #  - Name: X
+  #    Type: number
+  #  - Name: Y
+  #    Type: number
+  #  - Name: Z
+  #    Type: number
+#
+  #- Name: FromString
+  #  Dot: true
+  #  Description: Converts string to a Vector3
+  #  ReturnType: Vector3
+  #  Example: Vector3.FromString("10,10,0") -- Basically Vector3.new(10,10,0)
 
   - Name: GetHigherAxis
     Dot: true
     Description: Gets higher axis of a vector
     ReturnType: number
-    Example: Vector3.GetHigherAxis(Vector.new(1,2,3)) -- Returns 3
-    Parameters:
-    - Name: Vector
-      Type: Vector3
+    Example: Vector.new(1,2,3):GetHigherAxis() -- Returns 3
 
 
   
