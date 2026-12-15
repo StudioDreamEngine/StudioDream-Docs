@@ -1,0 +1,53 @@
+Name: Tween
+Description: Given object when user creates a tween in TweenService 
+Category: Animation
+Properties:
+  - Name: Group
+    ReadOnly: true
+    Description: A TweenGroup linked to the Tween
+    Type: TweenGroup
+
+  - Name: Elapsed
+    ReadOnly: true
+    Description: Elapsed tween time
+    Type: number
+
+  - Name: Playing
+    Description: If tween is Playing
+    ReadOnly: true
+    Type: number
+
+  - Name: Completed
+    Description: Invokes when tween ends
+    Type: Signal
+
+Methods:
+  - Name: Play
+    Description: Plays Tween
+
+  - Name: LinkToGroup
+    Description: Links Tween to a TweenGroup
+    Parameters:
+      - Name: Group
+        Type: TweenGroup
+
+  - Name: RemoveGroup
+    Description: Removes Tween from the linked group
+
+  - Name: Stop
+    Description: Stops Tween
+    Parameters:
+      - Name: GotoTarget
+        Type: boolean
+
+  - Name: Pause
+    Description: Pauses Tween
+
+  - Name: Cancel
+    Description: Stop the tween, then set it back to zero
+
+  - Name: Set
+    Description: Set tween animation time to given alpha
+    Parameters:
+      - Name: Alpha
+        Type: number

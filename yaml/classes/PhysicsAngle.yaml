@@ -1,0 +1,22 @@
+Name: PhysicsAngle
+Description: A Object that sets parent angle physics based
+Category: Physics
+BaseType: PhysicsForce
+IsAbstract: false
+IsCreatable: true
+Properties:
+
+  - Name: Stiffness
+    IsInternal: false
+    Type: number
+    Description: The force Stiffness
+
+  - Name: Damping
+    IsInternal: false
+    Type: number
+    Description: The force Damping
+
+  - Name: TargetAngle
+    IsInternal: false
+    Type: Vector3
+    Description: The target angle

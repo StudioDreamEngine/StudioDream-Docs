@@ -1,0 +1,7 @@
+Name: BillboardViewport
+Description: A Viewport2D that follows your camera on the 3D space
+Category: UI
+BaseType: SurfaceViewport
+IsAbstract: false
+IsCreatable: true
+Properties:

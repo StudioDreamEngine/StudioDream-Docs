@@ -1,0 +1,35 @@
+Name: RuntimeService
+Description: Service used for constant updating
+Category: Render
+IsCreatable: false
+Properties:
+
+  - Name: OnStep
+    Description: Invokes every frame
+    Type: Signal
+    Example: RuntimeService.OnStep:Connect(function(DeltaTime)/n print(DeltaTime)/n)
+    Parameters:
+      - Name: DeltaTime
+      - Type: number
+
+  - Name: OnRunning
+    Description: Invokes when RuntimeService starts
+    Type: Signal
+
+  - Name: Quitting
+    Description: Invokes when RuntimeService is ending, or when the project is closing
+    Type: Signal
+
+Methods:
+  - Name: GetGlobalTime
+    Description: Gets global time
+    ReturnType: time
+
+  - Name: GetUnixTime
+    Description: Gets unix time
+    ReturnType: time
+
+  - Name: GetCpuTime
+    Description: Gets cpu time
+    ReturnType: time
+  

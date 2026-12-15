@@ -1,0 +1,6 @@
+Name: RequirableScript
+Description: An requireble version of script, you can require it by using require(path)
+Category: Scripting
+IsAbstract: false
+BaseType: BaseScript
+Properties:

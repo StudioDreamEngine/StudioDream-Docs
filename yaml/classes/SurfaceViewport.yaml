@@ -1,0 +1,17 @@
+Name: SurfaceViewport
+Description: A Viewport2D that sits on a Drawable3D face
+Category: UI
+BaseType: Viewport2D
+IsAbstract: false
+IsCreatable: true
+Properties:
+
+  - Name: DisplaySide
+    IsInternal: false
+    Type: Enum
+    Description: The side the Viewport sits
+
+  - Name: DisableDepth
+    IsInternal: false
+    Type: Enum
+    Description: Disables viewport depth

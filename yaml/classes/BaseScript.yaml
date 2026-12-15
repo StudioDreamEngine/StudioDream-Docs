@@ -1,0 +1,21 @@
+Name: BaseScript
+Description: Base class for scripts
+Category: Scripting
+BaseType: Thing
+IsAbstract: true
+Properties:
+
+  - Name: ScriptContents
+    ReadOnly: true
+    Type: string
+    Description: The script content
+
+  - Name: Resource
+    ReadOnly: true
+    Type: Resource
+    Description: The script file
+
+  - Name: Enabled
+    ReadOnly: true
+    Type: boolean
+    Description: If script automaticly runs when project starts

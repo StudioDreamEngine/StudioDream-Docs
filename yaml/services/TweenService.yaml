@@ -1,0 +1,39 @@
+Name: TweenService
+Description: Service used for tweening any object
+Category: Animation
+IsCreatable: false
+Properties:
+
+Methods:
+  - Name: CreateGroup
+    Description: Creates a TweenGroup object
+    ReturnType: TweenGroup
+
+  - Name: Create
+    Description: Creates tween animation
+    Parameters:
+    - Name: Subject
+      Type: Thing
+    - Name: Target
+      Type: table
+    - Name: Style
+      Type: Enum
+    - Name: Time
+      Type: number
+      
+    ReturnType: Tween
+
+  - Name: CreateAndPlay
+    Description: Creates tween animation and plays it right after
+    Parameters:
+    - Name: Subject
+      Type: Thing
+    - Name: Target
+      Type: table
+    - Name: Style
+      Type: Enum
+    - Name: Time
+      Type: number
+      
+    ReturnType: Tween
+  

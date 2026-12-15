@@ -1,0 +1,22 @@
+Name: PhysicsPosition
+Description: A Object that sets parent position physics based
+Category: Physics
+BaseType: PhysicsForce
+IsAbstract: false
+IsCreatable: true
+Properties:
+
+  - Name: Stiffness
+    IsInternal: false
+    Type: number
+    Description: The force Stiffness
+
+  - Name: Damping
+    IsInternal: false
+    Type: number
+    Description: The force Damping
+
+  - Name: Position
+    IsInternal: false
+    Type: Vector3
+    Description: The target position

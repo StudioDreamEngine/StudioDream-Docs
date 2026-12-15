@@ -1,0 +1,48 @@
+Name: ResourceService
+Description: Service used for getting project resources
+Category: Data
+IsCreatable: false
+Properties:
+
+Methods:
+  - Name: LoadScene
+    Description: Loads up a scene
+    ReturnType: Scene
+    Parameters:
+    - Name: Identifier
+      Type: Identifier
+  
+  - Name: UnloadIdentifier
+    Description: Unloads given Identifier
+    Parameters:
+    - Name: Identifier
+      Type: Identifier
+
+  - Name: GetIdentifierFromPath
+    Description: Gets identifier from given path
+    Example: ResourceService:GetIdentifierFromPath("Project/Assets/Luz.obj")
+    Parameters:
+    - Name: Identifier
+      Type: Identifier
+
+  - Name: ChangeScene
+    Description: Loads a new scene, replacing current Environment,
+    Parameters:
+    - Name: Scene
+      Type: Identifier
+
+  - Name: CreateBuffer
+    Description: Create a buffer object and return its Identifier ID
+    ReturnType: number
+    Parameters:
+    - Name: Data
+      Type: any
+
+  - Name: ChangeBufferReference
+    Description: Change the data being used by this buffer
+    Parameters:
+    - Name: IdentifierID
+      Type: string
+    - Name: NewReference
+      Type: any
+  

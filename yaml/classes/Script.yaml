@@ -1,0 +1,10 @@
+Name: Script
+Description: Script thing, nothing much to say
+Category: Scripting
+IsAbstract: false
+BaseType: BaseScript
+Properties:
+
+  - Name: RestartOnEnable
+    Type: boolean
+    Description: When true, If the script gets disabled then enabled again, it will run a second time

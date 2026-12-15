@@ -1,0 +1,32 @@
+Name: TweenGroup
+Description: Given object when user creates a tween group in TweenService 
+Category: Animation
+IsCreatable: false
+Properties:
+  - Name: Playing
+    IsInternal: false
+    Type: boolean
+    ReadOnly: true
+    Description: If TweenGroup is Playing
+
+Methods:
+  - Name: Add
+    Description: Links a Tween to TweenGroup
+    Parameters:
+    - Name: Tween
+      Type: Tween
+
+  - Name: Remove
+    Description: Removes linked Tween to TweenGroup
+    Parameters:
+    - Name: Tween
+      Type: Tween
+
+  - Name: Toggle
+    Description: Toggles playing tweens
+    Parameters:
+    - Name: Paused
+      Type: boolean
+
+
+  

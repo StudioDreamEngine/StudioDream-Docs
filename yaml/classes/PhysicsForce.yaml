@@ -1,0 +1,12 @@
+Name: PhysicsForce
+Description: A Object that applies force to their parent
+Category: Physics
+BaseType: Thing
+IsAbstract: false
+IsCreatable: true
+Properties:
+
+  - Name: Force
+    IsInternal: false
+    Type: Vector3
+    Description: The force being applied in world space

@@ -1,0 +1,17 @@
+Name: SatisfactoryService
+Description: Service used for SATISFACTION (this is a joke service)
+Category: Satisfaction
+IsCreatable: false
+Properties:
+
+Methods:
+  - Name: SatisfyMe
+    Description: Gets a random cool saying selected by us, and Luz, and Eron
+    ReturnType: string
+
+  - Name: InfuriateMe
+    Description: DESTROYES HALF OF YOUR PROJECT OBJECTS!!!
+
+  - Name: ColonThreeify
+    Description: Now every print ends with a cute face ;)
+  
