@@ -1,6 +1,7 @@
 Name: Joystick
 Description: Given object type when gets by InputService
 Category: Input
+BaseType: Object
 IsCreatable: false
 Properties:
   - Name: Name

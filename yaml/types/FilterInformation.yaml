@@ -2,6 +2,7 @@ Name: FilterInformation
 Description: Given object type when filters an information in SpatialService
 Category: Data
 IsCreatable: false
+BaseType: Object
 Properties:
   - Name: Whitelist
     IsInternal: false

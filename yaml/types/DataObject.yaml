@@ -2,6 +2,7 @@ Name: DataObject
 Description: Given object type when creates or gets a data in DataService
 Category: Data
 IsCreatable: false
+BaseType: Object
 Properties:
   - Name: Path
     IsInternal: false
