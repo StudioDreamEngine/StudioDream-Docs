@@ -1,0 +1,7 @@
+Name: GuiContainer
+Description: An viewport container only for UI
+Category: Containers
+BaseType: ViewportContainer
+Properties:
+  
+Methods:

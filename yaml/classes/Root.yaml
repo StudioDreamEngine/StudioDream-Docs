@@ -1,0 +1,48 @@
+Name: Root
+Description: The project root object
+Category: Containers
+BaseType: Thing
+Properties:
+
+  - Name: ViewportChanged
+    IsInternal: false
+    Type: Signal
+    Description: Invokes when project main viewport changes
+
+  - Name: LODDistance
+    IsInternal: false
+    Type: number
+    Description: The project level of detail distance
+
+  - Name: FrustumCheck
+    IsInternal: false
+    Type: boolean
+    Description: If ture, the game will only load 3D objects that the user can see
+
+
+Methods:
+
+  - Name: Clear
+    Description: Clears project, not recommended for usage
+
+  - Name: GetService
+    Description: Gets a Studio Dream service, but it is recommended to use the global Service()
+    ReturnType: Service
+    Parameters:
+      - Name: Service
+        Type: string
+        Description: The service name you wanna get
+
+  - Name: GetCamera
+    Description: Gets current linked Environment camera
+    ReturnType: Thing
+
+  - Name: GetEnvironment
+    Description: Gets current loaded Environment
+    ReturnType: Thing
+
+  - Name: GetHUD
+    Description: Gets project HUD global
+    ReturnType: Thing
+
+  

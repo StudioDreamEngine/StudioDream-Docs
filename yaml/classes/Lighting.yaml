@@ -1,0 +1,46 @@
+Name: Lighting
+Description: An object that holds and maintains a 3D world lighting
+Category: Containers
+BaseType: Thing
+Properties:
+  - Name: AmbOccQuality
+    Type: number
+    Description: The ambient occlusion quality
+
+  - Name: AmbOccResolution
+    Type: number
+    Description: The ambient occlusion resolution
+
+  - Name: AmbOccBlur
+    Type: number
+    Description: If the ambient occlusion has blur
+
+  - Name: BloomQuality
+    Type: number
+    Description: The light bloom quality
+
+  - Name: BloomResolution
+    Type: number
+    Description: The light bloom resolution
+
+  - Name: BloomSize
+    Type: number
+    Description: The light bloom size
+
+  - Name: BloomStrength
+    Type: number
+    Description: The light bloom strength
+
+  - Name: ShadowIntensity
+    Type: number
+    Description: How much intensity the shadow will have
+
+  - Name: Gamma
+    Type: number
+    Description: How much darker spots will have light
+
+  - Name: Sky
+    Type: Thing
+    Description: Links a Sky thing to the Lighting
+
+Methods:

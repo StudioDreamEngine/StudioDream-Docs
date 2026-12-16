@@ -1,0 +1,7 @@
+Name: Assets
+Description: An object that holds any object, this is used for project organization.
+Category: Containers
+BaseType: Thing
+Properties:
+
+Methods:

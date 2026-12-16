@@ -1,0 +1,7 @@
+Name: HUD
+Description: An object that holds and maintains the project UI
+Category: Containers
+BaseType: GuiContainer
+Properties:
+
+Methods:

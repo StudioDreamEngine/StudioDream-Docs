@@ -1,0 +1,41 @@
+Name: CastResult
+Description: The result of a raycast 
+Category: Data
+Properties:
+
+  - Name: Thing
+    Type: Thing
+    ReadOnly: true
+    Description: The thing that the raycast hit
+
+  - Name: UUID
+    Type: string
+    ReadOnly: true
+    Description: The UUID of the object that got hit
+
+  - Name: Position
+    Type: Vector3
+    ReadOnly: true
+    Description: The position of the raycast hit
+
+  - Name: Normal
+    Type: Vector2
+    ReadOnly: true
+    Description: The normal of the raycast hit
+
+  - Name: Normal
+    Type: Vector3
+    ReadOnly: true
+    Description: The normal of the raycast hit
+
+  - Name: Ref
+    Type: Vector3
+    ReadOnly: true
+    Description: The class reference of the raycast object hit
+
+  - Name: UV
+    Type: Vector2
+    ReadOnly: true
+    Description: The UV of the raycast hit
+
+Methods:
