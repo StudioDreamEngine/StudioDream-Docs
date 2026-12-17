@@ -3,6 +3,66 @@ Description: Represents a 3D Transformation
 Category: Basic
 BaseType: Object
 Constructors:
+  - Name: LookTowards
+    Description: Create a Transform3D that is looking in a direction
+    ReturnType: Transform3D
+    Parameters:
+      - Name: Eye
+        Description: The origin of the Transform3D.
+        Type: Vector3
+      - Name: Direction
+        Description: The direction, relative to the Eye.
+        Type: Vector3
+  - Name: LookAt
+    Description: Create a Transform3D looking from point Eye to point Target
+    ReturnType: Transform3D
+    Parameters:
+      - Name: Eye
+        Description: The origin point, where the transform is.
+        Type: Vector3
+      - Name: Target
+        Description: Where the transform is looking towards.
+        Type: Vector3
+  - Name: FromAngle
+    Description: Create a Transform3D from euler angles (Order XYZ, Radians)
+    ReturnType: Transform3D
+    Parameters:
+      - Name: X
+        Type: number
+        Description: The X Rotation (Pitch)
+      - Name: Y
+        Type: number
+        Description: The Y Rotation (Yaw)
+      - Name: Z
+        Type: number
+        Description: The Z Rotation (Roll)
+  - Name: FromAngle
+    Description: Create a Transform3D from euler angles (Order XYZ, Radians)
+    ReturnType: Transform3D
+    Parameters:
+      - Name: Rotation
+        Description: The rotation expressed as a Vector3.
+        Type: Vector3
+  - Name: FromPosition
+    Description: Create a Transform3D at this position.
+    ReturnType: Transform3D
+    Parameters:
+      - Name: X
+        Type: number
+        Description: The X Position
+      - Name: Y
+        Type: number
+        Description: The Y Position
+      - Name: Z
+        Type: number
+        Description: The Z Position
+  - Name: FromPosition
+    Description: Create a Transform3D at this position.
+    ReturnType: Transform3D
+    Parameters:
+      - Name: Position
+        Type: Vector3
+        Description: The Position, expressed as a Vector3
   - Name: FromMatrix
     Description: Create a Transform3D from a DreamMat4
     IsInternal: true
@@ -12,18 +72,6 @@ Constructors:
         Type: DreamMat4
 
 Properties:
-  - Name: Matrix
-    IsInternal: true
-    Type: DreamMat4
-    Description: The internal 4x4 matrix of the Transform.
-  - Name: Basis
-    IsInternal: true
-    Type: DreamMat4
-    Description: The internal 4x4 basis matrix of the Transform.
-  - Name: Origin
-    IsInternal: true
-    Type: DreamMat4
-    Description: The internal 4x4 origin matrix of the Transform.
   - Name: Side
     Type: Vector3
     Description: The Side Vector

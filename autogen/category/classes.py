@@ -40,7 +40,7 @@ def generate_props(append_line, file_yaml, name):
         append_line(f"### {prop["Name"]}:{type} {{ property }}")
         append_line(add_flags(prop))
         append_line("")
-        append_line(get_default(prop, "Description", f"The {prop["Name"]} of this object."))
+        append_line(get_default(prop, "Description", f"The {prop["Name"]} of this {file_yaml["Name"]}."))
 
         if ("Example" in prop.keys()):
             append_line("### Example")
