@@ -5,17 +5,12 @@ BaseType: Thing
 IsAbstract: true
 Properties:
 
-  - Name: ScriptContents
-    ReadOnly: true
-    Type: string
-    Description: The script content
-
   - Name: Resource
     ReadOnly: true
     Type: Resource
-    Description: The script file
+    Description: This script object's resource.
 
   - Name: Enabled
     ReadOnly: true
     Type: boolean
-    Description: If script automaticly runs when project starts
+    Description: If script automatically runs when project starts

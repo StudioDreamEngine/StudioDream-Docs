@@ -1,5 +1,5 @@
 Name: AnimatedImage2D
-Description: Animated version of Image2D (Old TwoDeeService)
+Description: Extension of Image2D that enables for animated sprites
 Category: UI
 BaseType: Image2D
 IsAbstract: false
@@ -7,48 +7,35 @@ IsCreatable: true
 Properties:
 
   - Name: CurrentPlaying
-    IsInternal: false
     Type: table
-    Description: Current playing storaged animation
+    Description: Current playing animation 
 
   - Name: DoesLoop
-    IsInternal: false
     Type: boolean
-    Description: Sets if CurrentPlaying animation loops
+    Description: Sets if the animation loops.
 
   - Name: Playing
-    IsInternal: false
     ReadOnly: true
     Type: boolean
-    Description: Gets true when theres a playing animation
+    Description: Weither or not an animation is playing.
 
   - Name: Reverse
-    IsInternal: false
     Type: boolean
-    Description: If true, animation plays on reverse
+    Description: If true, the animation will play in reverse
 
   - Name: FramesPerSecond
-    IsInternal: false
     Type: number
-    Description: How much frames per second will pass
+    Description: How many frames for per second this animation plays at.
 
   - Name: FrameIn
-    IsInternal: false
     ReadOnly: true
     Type: number
     Description: What frame the CurrentPlaying animation is
 
   - Name: Direction
-    IsInternal: false
     ReadOnly: true
     Type: number
-    Description: The direction of the animation (1 for normal, -1 for another way)
-
-  - Name: OnEnd
-    IsInternal: false
-    ReadOnly: true
-    Type: Signal
-    Description: Invokes when CurrentPlaying animation ends
+    Description: The direction of the animation (1 is normal, -1 is flipped)
 
 Methods:
 
@@ -66,19 +53,22 @@ Methods:
     ReturnType: table
 
   - Name: Play
-    Description: If the animation storaged exists, plays it
+    Description: Plays an animation, if it exists.
     Parameters:
     - Name: Name
       Type: string
 
   - Name: Pause
-    Description: Pauses CurrentPlaying animation
+    Description: Plays the current animation.
 
   - Name: Stop
-    Description: Stops CurrentPlaying animation
+    Description: Stops the current animation.
 
   - Name: SetFrameByFrameIn
     Description: Sets frame by given number
     Parameters:
     - Name: FrameIn
       Type: number
+Signals:
+  - Name: OnEnd
+    Description: Invoked when currently playing animation ends

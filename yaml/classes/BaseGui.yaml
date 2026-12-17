@@ -5,52 +5,34 @@ BaseType: Thing
 IsAbstract: true
 Properties:
   - Name: Size
-    IsInternal: false
     Type: Pivot2D
     Description: Size of thing
   
   - Name: Position
-    IsInternal: false
     Type: Pivot2D
     Description: Position of thing
   
   - Name: Pivot
-    IsInternal: false
     Type: Vector2
     Description: Pivot or Anchor of thing
   
   - Name: Rotation
-    IsInternal: false
     Type: number
     Description: Rotation of thing
   
   - Name: Layer
-    IsInternal: false
     Type: number
     Description: Layer of thing
   
-  - Name: PropagatedChange
-    IsInternal: false
-    Type: Signal
-    Description: Invoked when visbility or size are changed
-  
-  - Name: PostTransform
-    IsInternal: false
-    Type: Signal
-    Description: Invoked when transforms are updated
-  
   - Name: AutomaticSize
-    IsInternal: false
     Type: Enum.AutomaticSize
     Description: When index, sizes thing based on the position and size of the children
   
   - Name: SquareAxis
-    IsInternal: false
     Type: Enum.SquareAxis
-    Description: When index, sizes thing based on a square
+    Description: If this is assigned a value, determines how the object will be scaled relative to its parent, simillar to SizeConstraint
   
   - Name: BlendMode
-    IsInternal: false
     Type: Enum.BlendMode
     Description: Blending mode of this UI Object
   
@@ -92,12 +74,12 @@ Properties:
   - Name: BackgroundColor
     IsInternal: false
     Type: Color
-    Description: Thing background color
+    Description: The Background color of the UI element.
   
   - Name: BackgroundTransparency
     IsInternal: false
     Type: number
-    Description: Thing background transparency
+    Description: The Background Transparency of the UI Element.
   
   - Name: ForegroundColor
     IsInternal: false
@@ -112,58 +94,58 @@ Properties:
   - Name: Transparency
     IsInternal: false
     Type: number
-    Description: Thing transparency
+    Description: The global transparency of this UI element.
 
   - Name: ViewportPosition
     IsInternal: false
     ReadOnly: true
     Type: Vector2
-    Description: Thing position based on the viewport
+    Description: The position of of this object, relative to the actual screen
 
   - Name: AbsolutePosition
     IsInternal: false
     ReadOnly: true
     Type: Vector2
-    Description: Thing absolute position
+    Description: The position of this object, relative to where it is in its parent viewport
 
   - Name: AbsoluteRotation
     IsInternal: false
     ReadOnly: true
     Type: number
-    Description: Thing absolute rotation
+    Description: The complete rotation of this object, accounting for parent rotation
 
   - Name: AbsolutePivot
     IsInternal: false
     ReadOnly: true
     Type: Vector2
-    Description: Thing absolute pivot
+    Description: The absolute pivot of this object, as in the pivot of this object in pixels.
   
   - Name: AbsoluteSize
     IsInternal: false
     ReadOnly: true
     Type: Vector2
-    Description: Thing absolute size
+    Description: The absolute size of this object, as in the size in pixels
   
-  - Name: RotationPivot
-    IsInternal: false
-    Type: Vector2
-    Description: Thing rotation pivot
+  #- Name: RotationPivot
+  #  IsInternal: false
+  #  Type: Vector2
+  #  Description: Thing rotation pivot
 
-  - Name: CenterRotation
-    IsInternal: false
-    Type: boolean
-    Description: If true, rotation ignores RotationPivot and rotates by the center
+  #- Name: CenterRotation
+  #  IsInternal: false
+  #  Type: boolean
+  #  Description: If true, rotation ignores RotationPivot and rotates by the center
 
   - Name: Visible
     IsInternal: false
     Type: boolean
-    Description: If false, doesnt display thing and their children
+    Description: If this element, and its children are rendering or not.
 
   - Name: TruelyVisible
     IsInternal: false
     ReadOnly: true
     Type: boolean
-    Description: Thing truely visiblity
+    Description: If this element is truely visible in the viewport right now.
 
 Methods:
   - Name: IsVisible
@@ -176,3 +158,8 @@ Methods:
 
 
   
+Signals:
+  - Name: PropagatedChange
+    Description: Invoked when visbility or size are changed
+  - Name: PostTransform
+    Description: Invoked when transforms are updated

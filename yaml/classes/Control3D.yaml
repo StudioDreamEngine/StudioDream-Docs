@@ -1,0 +1,72 @@
+Name: Control3D
+Description: The base class for all control objects
+Category: 3D
+BaseType: Transformable3D
+IsAbstract: true
+Developer: true
+Properties:
+  - Name: Adornee
+    Type: Transformable3D
+    Description: The object this Control is attached to
+  - Name: Down
+    Description: Which Control Adorn is being held down by the mouse.
+    IsInternal: true
+  - Name: Hovering
+    Description: Which Control Adorn is being hovered by the mouse.
+    IsInternal: true
+  - Name: GridSnap
+    Type: number
+    Description: The snap value used for scale and movement
+  - Name: RotationSnap
+    Type: number
+    Description: The snap value used for rotation
+  - Name: AdornObject
+    Type: DreamAdorn
+    Description: The root adorn object for all adorns in this Control.
+    IsInternal: true
+  - Name: Adorns
+    Description: All adorn objects within the root adorn.
+    IsInternal: true
+  - Name: Materials
+    IsInternal: true
+Methods:
+  - Name: UpdateGrid
+    Description: Update one of the snap properties to the value of ToWhat
+    Parameters:
+      - Name: Name
+        Description: The target snap
+        Type: string
+      - Name: ToWhat
+        Description: The target value
+        Type: number
+  - Name: Snap
+    Description: Utility function to determine how to handle snap
+    Parameters:
+      - Name: Value
+        Description: The value to snap to the nearest value
+        Type: number
+      - Name: By
+        Description: The value to snap to
+        Type: number
+  - Name: OnStart
+    Description: Virtual callback when control is initally held
+  - Name: OnChange
+    Description: Virtual callback when mouse position is changed
+  - Name: UpdateAdorn
+    Description: Virtual function called for every control object
+    Parameters:
+      - Name: Axis
+        Type: Vector3
+      - Name: Adorn
+        Type: DreamAdorn
+      - Name: Transform
+        Type: Transform3D
+      - Name: CameraDistance
+        Type: number
+Signals:
+  - Name: ControlChanged
+    Description: Fired when information about this control is changed
+  - Name: StartControl
+    Description: Fired when control is initally held down
+  - Name: EndControl
+    Description: Fired when control stops being held down

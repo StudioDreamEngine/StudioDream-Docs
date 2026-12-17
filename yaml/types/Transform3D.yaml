@@ -1,0 +1,61 @@
+Name: Transform3D
+Description: Represents a 3D Transformation
+Category: Basic
+BaseType: Object
+Constructors:
+  - Name: FromMatrix
+    Description: Create a Transform3D from a DreamMat4
+    IsInternal: true
+    ReturnType: Transform3D
+    Parameters:
+      - Name: Matrix
+        Type: DreamMat4
+
+Properties:
+  - Name: Matrix
+    IsInternal: true
+    Type: DreamMat4
+    Description: The internal 4x4 matrix of the Transform.
+  - Name: Basis
+    IsInternal: true
+    Type: DreamMat4
+    Description: The internal 4x4 basis matrix of the Transform.
+  - Name: Origin
+    IsInternal: true
+    Type: DreamMat4
+    Description: The internal 4x4 origin matrix of the Transform.
+  - Name: Side
+    Type: Vector3
+    Description: The Side Vector
+  - Name: Forward
+    Type: Vector3
+    Description: The Forward Vector
+  - Name: Up
+    Type: Vector3
+    Description: The Up Vector
+  - Name: Position
+    Type: Vector3
+    Description: The Position of this Transform in 3D Space
+Methods:
+  - Name: GetMatrix
+    ReturnType: DreamMat4
+    IsInternal: true
+    Description: Get the Internal matrix 
+  - Name: AsAngle
+    ReturnType: Vector3
+    Description: Return the Euler angles of the transform (XYZ order)
+  - Name: Copy
+    ReturnType: Transform3D
+    Description: Return an identical copy of the transform
+  - Name: GetBasis
+    ReturnType: Transform3D
+    Description: Get the basis of the transform (no position)
+  - Name: Inverse
+    ReturnType: Transform3D
+    Description: Returns a reversed version of the transform, using some fancy math
+  - Name: GetOrigin
+    ReturnType: Transform3D
+    Description: Returns a version of the transform with an identity basis
+  - Name: Lerp
+    Experimental: true
+    Description: 

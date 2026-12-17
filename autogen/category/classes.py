@@ -6,6 +6,81 @@ import shutil
 global icons_path
 icons_path = path.Path(".") / "docs" / "theme"/ ".icons" / "studiodream"
 
+def get_default(dict, key, default=False):
+    return (key in dict.keys()) and dict[key] or default
+
+def add_flags(prop):
+    flags = []
+
+    if get_default(prop, "IsAccessible"): flags.append("Accessible")
+    if get_default(prop, "IsSerialized"): flags.append("Serialized")
+    if get_default(prop, "IsInternal"): flags.append("Internal")
+    if get_default(prop, "ReadOnly"): flags.append("ReadOnly")
+    if get_default(prop, "Getter"): flags.append("Has Getter")
+    if get_default(prop, "Setter"): flags.append("Has Setter")
+    if get_default(prop, "Experimental"): flags.append("Experimental")
+    if get_default(prop, "Dot"): flags.append("This method uses . instead of :")
+
+    return f"``{"`` ``".join(flags)}``"
+
+def generate_props(append_line, file_yaml, name):
+    properties = (name in file_yaml) and file_yaml[name] or []
+
+    if len(properties) > 0:
+        append_line("")
+        append_line("## "+name)
+        append_line("")
+
+    for prop in properties:
+        type = get_default(prop, "Type", "void")
+
+        if not ("IsAccessible" in prop.keys()):
+            prop["IsAccessible"] = True
+
+        append_line(f"### {prop["Name"]}:{type} {{ property }}")
+        append_line(add_flags(prop))
+        append_line("")
+        append_line(get_default(prop, "Description", f"The {prop["Name"]} of this object."))
+
+        if ("Example" in prop.keys()):
+            append_line("### Example")
+            append_line("```lua\n"+prop["Example"].replace("\\n", "\n")+"\n```")
+        else:
+            append_line("")
+
+def generate_methods(append_line, file_yaml, name):
+    methods = (name in file_yaml) and file_yaml[name] or []
+
+    if len(methods) > 0:
+        append_line("")
+        append_line("## "+name)
+        append_line("")
+
+    for method in methods:
+        parameters = get_default(method, "Parameters", [])
+        return_type = get_default(method, "ReturnType", "void")
+        params = []
+
+        for param in parameters:
+            optional = get_default(param, "IsOptional")
+            desc = get_default(param, "Description", "")
+
+            params.append(f"{param["Name"]};{param["Type"]}{optional and "?" or ""};{desc}")
+
+        method["IsAccessible"] = True
+
+        append_line(f"### {method["Name"]}({",".join(params)}):{return_type} {{ method }}")
+        append_line(add_flags(method))
+        append_line("")
+        append_line(get_default(method, "Description", "Missing Documentation!"))
+        append_line("")
+
+        if ("Example" in method.keys()):
+            append_line("### Example")
+            append_line("```lua\n"+method["Example"].replace("\\n", "\n")+"\n```")
+        else:
+            append_line("")
+
 def generate(source: path.Path, target: path.Path):
     classes = {}
     inherited_by = {}
@@ -44,23 +119,6 @@ def generate(source: path.Path, target: path.Path):
         # Start creating the md file
         mk = ""
         def append_line(line): nonlocal mk; mk += line+"\n" # Fucking dumbassery
-
-        def get_default(dict, key, default=False):
-            return (key in dict.keys()) and dict[key] or default
-
-        def add_flags(prop):
-            flags = []
-
-            if get_default(prop, "IsAccessible"): flags.append("Accessible")
-            if get_default(prop, "IsSerialized"): flags.append("Serialized")
-            if get_default(prop, "IsInternal"): flags.append("Internal")
-            if get_default(prop, "ReadOnly"): flags.append("ReadOnly")
-            if get_default(prop, "Getter"): flags.append("Has Getter")
-            if get_default(prop, "Setter"): flags.append("Has Setter")
-            if get_default(prop, "Experimental"): flags.append("Experimental")
-            if get_default(prop, "Dot"): flags.append("This method uses . instead of :")
-
-            return f"``{"`` ``".join(flags)}``"
         
         append_line("---")
         append_line("title: " + name)
@@ -96,61 +154,10 @@ def generate(source: path.Path, target: path.Path):
             append_line("{{ notnewable() }}")
             append_line("")
 
-        properties = ("Properties" in file_yaml) and file_yaml["Properties"] or []
-
-        if len(properties) > 0:
-            append_line("")
-            append_line("## Properties")
-            append_line("")
-
-        for prop in properties:
-            type = get_default(prop, "Type", "void")
-
-            if not ("IsAccessible" in prop.keys()):
-                prop["IsAccessible"] = True
-
-            append_line(f"### {prop["Name"]}:{type} {{ property }}")
-            append_line(add_flags(prop))
-            append_line("")
-            append_line(get_default(prop, "Description", f"The {prop["Name"]} of this object."))
-
-            if ("Example" in prop.keys()):
-                append_line("#### Example")
-                append_line("```lua\n"+prop["Example"].replace("\\n", "\n")+"\n```")
-            else:
-                append_line("")
-
-        methods = ("Methods" in file_yaml) and file_yaml["Methods"] or []
-
-        if len(methods) > 0:
-            append_line("")
-            append_line("## Methods")
-            append_line("")
-
-        for method in methods:
-            parameters = get_default(method, "Parameters", [])
-            return_type = get_default(method, "ReturnType", "void")
-            params = []
-
-            for param in parameters:
-                optional = get_default(param, "IsOptional")
-                desc = get_default(param, "Description", "")
-
-                params.append(f"{param["Name"]};{param["Type"]}{optional and "?" or ""};{desc}")
-
-            method["IsAccessible"] = True
-
-            append_line(f"### {method["Name"]}({",".join(params)}):{return_type} {{ method }}")
-            append_line(add_flags(method))
-            append_line("")
-            append_line(get_default(method, "Description", "Missing Documentation!"))
-            append_line("")
-
-            if ("Example" in method.keys()):
-                append_line("#### Example")
-                append_line("```lua\n"+method["Example"].replace("\\n", "\n")+"\n```")
-            else:
-                append_line("")
+        generate_methods(append_line, file_yaml, "Constructors")
+        # TODO: Constants
+        generate_props(append_line, file_yaml, "Properties")
+        generate_methods(append_line, file_yaml, "Methods")
 
         signals = ("Signals" in file_yaml) and file_yaml["Signals"] or []
 

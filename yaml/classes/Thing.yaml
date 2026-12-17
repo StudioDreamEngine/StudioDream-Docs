@@ -30,8 +30,8 @@ Properties:
     Description: Thing current parent
   - Name: Scene
     IsInternal: false
-    Type: Thing
-    Description: Thing parented Scene
+    Type: Identifier
+    Description: The Identifier ID for this object, in the case it is a scene.
   - Name: UUID
     IsInternal: false
     Type: Thing
