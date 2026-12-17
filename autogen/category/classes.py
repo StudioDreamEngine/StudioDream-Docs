@@ -115,7 +115,7 @@ def generate(source: path.Path, target: path.Path):
             append_line(get_default(prop, "Description", f"The {prop["Name"]} of this object."))
 
             if ("Example" in prop.keys()):
-                append_line("### Example")
+                append_line("#### Example")
                 append_line("```lua\n"+prop["Example"].replace("\\n", "\n")+"\n```")
             else:
                 append_line("")
@@ -147,7 +147,7 @@ def generate(source: path.Path, target: path.Path):
             append_line("")
 
             if ("Example" in method.keys()):
-                append_line("### Example")
+                append_line("#### Example")
                 append_line("```lua\n"+method["Example"].replace("\\n", "\n")+"\n```")
             else:
                 append_line("")

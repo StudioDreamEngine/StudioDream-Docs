@@ -1,0 +1,39 @@
+Name: Signal
+Description: Signal is a object used to invoke functions 
+Category: Input
+  
+Methods:
+  - Name: Connect
+    Description: Connects a function to be invoked on signal
+    ReturnType: SignalConnection
+    Parameters:
+    - Name: Function
+      Type: function
+      Description: The function that will get connected
+
+  - Name: ConnectDeferred
+    Description: Connects a function to be invoked on signal (???)
+    ReturnType: SignalConnection
+    Parameters:
+    - Name: Function
+      Type: function
+      Description: The function that will get connected
+
+  - Name: ConnectOnce
+    Description: Connects a function to be invoked on signal, when a signal is invoked, it automaticly disconnects the function to the signal, this the SignalConnection only having one use
+    ReturnType: SignalConnection
+    Parameters:
+    - Name: Function
+      Type: function
+      Description: The function that will get connected
+
+  - Name: DisconnectAll
+    Description: Disconnect all connected functions
+
+  - Name: Invoke
+    Description: Invokes all connected functions
+    ReturnType: SignalConnection
+    Parameters:
+    - Name: Values
+      Type: tuple
+      Description: Anything you put here, will be transfered to the functions parameters

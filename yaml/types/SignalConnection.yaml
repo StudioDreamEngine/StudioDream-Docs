@@ -1,0 +1,7 @@
+Name: SignalConnection
+Description: Object given when you connect a function to a Signal 
+Category: Input
+  
+Methods:
+  - Name: Disconnect
+    Description: Disconnects function to Signal

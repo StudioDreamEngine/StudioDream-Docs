@@ -1,6 +1,8 @@
 ---
-title: Globals
+title: General
+description: General globals that does simple things
 ---
+General globals that does simple things
 
 ## Script
 
@@ -37,5 +39,5 @@ Gets a thing by their UUID
 ### Example
 
 ```lua
-local Poop = GetThing("u123-u456-i789-d901")
+local Poop = GetThing("u123-u456-i789-d901") -- not a real UUID obv
 ```
