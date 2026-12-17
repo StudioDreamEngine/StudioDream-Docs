@@ -67,17 +67,6 @@ Scheduler.Yield(1)
 Scheduler.CancelTask(Task) -- never plays "Play after 3 seconds.."
 ```
 
-### CreateTask(Function;function;):Coroutine { method }
-
-Creates a new task
-#### Example
-
-```lua
-local Task = Scheduler.CreateTask(function()
-    print("Hello!")
-end)
-```
-
 ### DelayTask(Time;number; ,Function;function;):Coroutine { method }
 
 Play a new task after the given time

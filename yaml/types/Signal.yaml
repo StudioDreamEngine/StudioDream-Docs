@@ -12,7 +12,7 @@ Methods:
       Description: The function that will get connected
 
   - Name: ConnectDeferred
-    Description: Connects a function to be invoked on signal (???)
+    Description: The function given will be ran at the start of the next frame
     ReturnType: SignalConnection
     Parameters:
     - Name: Function
