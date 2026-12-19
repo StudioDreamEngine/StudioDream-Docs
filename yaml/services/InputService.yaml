@@ -2,7 +2,7 @@ Name: InputService
 Description: Service used to keep track of input
 Category: Input
 IsCreatable: false
-Properties:
+Properties: # TODO: Move to signal section
   - Name: KeyEvent
     IsInternal: false
     Type: Signal
@@ -20,6 +20,10 @@ Properties:
     Type: Signal
     Description: Returns InputMouseObject when mouse is moved
     ReturnType: InputMouseObject
+
+  - Name: MouseWheel
+    Description: Returns the y velocity of the mouse wheel when moved
+    ReturnType: number
 
   - Name: JoystickAdded
     IsInternal: false
