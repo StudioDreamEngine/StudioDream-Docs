@@ -8,6 +8,8 @@ jobs:
         uses: actions/checkout@v6
       - name: Install Dependencies
         run: pip install -r requirements.txt
+      - name: Generate Docs
+        run: python ./autogen/generate.py
       - name: Build Site
         run: mkdocs build
       - name: Zip
