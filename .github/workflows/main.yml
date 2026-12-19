@@ -1,0 +1,24 @@
+name: Build Website (Docs)
+on: workflow_dispatch
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+      - name: Generate Docs
+        run: python ./autogen/generate.py
+      - name: Build Site
+        run: mkdocs build
+      - name: Zip
+        run: |
+          cd site
+          zip -r ./site.zip .
+      - name: Deploy
+        env:
+          STEY_HOSTING_TOKEN: ${{ secrets.HOSTING_TOKEN }}
+        run: |
+          cd site
+          curl --fail-with-body --show-error --request POST --url https://stey.games/api/v1/hosting/deploy --header "Authorization: Bearer $STEY_HOSTING_TOKEN" --header "Content-Type: application/zip" --data-binary @site.zip
