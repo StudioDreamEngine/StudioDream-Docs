@@ -15,6 +15,12 @@ Properties: # TODO: Move to signal section
     Description: Returns if mouse is being clicked or not
     ReturnType: boolean
 
+  - Name: WheelMoved
+    IsInternal: false
+    Type: Signal
+    Description: Invokes when wheel move
+    ReturnType: number
+
   - Name: MouseMoved
     IsInternal: false
     Type: Signal
