@@ -12,9 +12,6 @@ Properties:
     Type: DreamBoundingSphere
     IsInternal: true
     Description: An object used for performance reasons to know if an object should be rendered or is in range of a raycast.
-  - Name: World
-    Type: Environment
-    Description: The Environment object this Drawable is rendering and simulating physics in.
   - Name: Collidable
     Type: bool
     Setter: true

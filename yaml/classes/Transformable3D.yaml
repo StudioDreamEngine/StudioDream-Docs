@@ -13,6 +13,9 @@ Properties:
     IsSerialized: true
     Type: Transform3D
     Description: The Transformation of this object in 3D space
+  - Name: World
+    Type: Environment
+    Description: The Environment object this Drawable is rendering and simulating physics in.
   - Name: LocalTransform
     Experimental: true
     IsSerialized: true

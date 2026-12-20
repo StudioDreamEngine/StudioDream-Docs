@@ -26,7 +26,8 @@ Properties:
   
   - Name: AutomaticSize
     Type: Enum.AutomaticSize
-    Description: When index, sizes thing based on the position and size of the children
+    Experimental: true
+    Description: Position this object with its contents, Note that this property can appear broken as size changes will only occur if the direct contents of the object change position or size
   
   - Name: SquareAxis
     Type: Enum.SquareAxis
