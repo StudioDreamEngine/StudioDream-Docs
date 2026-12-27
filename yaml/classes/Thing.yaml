@@ -32,6 +32,10 @@ Properties:
     IsInternal: false
     Type: Identifier
     Description: The Identifier ID for this object, in the case it is a scene.
+  - Name: Debug
+    IsInternal: false
+    Type: boolean
+    Description: Flag that can be used by a runtime contributor or developer to help in debugging the behavior on an object
   - Name: UUID
     IsInternal: false
     Type: Thing
